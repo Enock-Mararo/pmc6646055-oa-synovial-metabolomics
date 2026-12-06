@@ -1,0 +1,31 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 2,Upregulated in Late OA over Healthy,Butanoate metabolism,34,19,3,0.22736,0.060408,0.0025905,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Urea cycle/amino group metabolism,85,39,4,0.28193,0.11585,0.0031691,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Aspartate and asparagine metabolism,114,62,5,0.34014,0.17708,0.0039446,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Glutamate metabolism,15,10,2,0.38728,0.081281,0.0047254,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Arginine and Proline Metabolism,45,28,3,0.38885,0.15108,0.0047541,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Alanine and Aspartate Metabolism,30,17,2,0.5666,0.19864,0.0097385,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Lysine metabolism,52,19,2,0.60763,0.23531,0.011617,,False
+Supp Table 2,Upregulated in Late OA over Healthy,"Valine, leucine and isoleucine degradation",65,20,2,0.62669,0.25382,0.012632,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Aminosugars metabolism,69,21,2,0.64485,0.27238,0.013698,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Pyrimidine metabolism,70,32,2,0.79558,0.46889,0.028678,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Drug metabolism - cytochrome P450,53,34,2,0.81526,0.50156,0.031995,,False
+Supp Table 2,Upregulated in Late OA over Healthy,"Glycine, serine, alanine and threonine metabolism",88,36,2,0.83308,0.53296,0.035474,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Tyrosine metabolism,160,59,2,0.94892,0.79839,0.084011,,False
+Supp Table 2,Upregulated in Late OA over Healthy,N-Glycan biosynthesis,48,11,1,1,0.42421,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Squalene and cholesterol biosynthesis,55,10,1,1,0.3944,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Carnitine shuttle,72,9,1,1,0.36309,1,,True
+Supp Table 2,Upregulated in Late OA over Healthy,Histidine metabolism,33,15,1,1,0.52974,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Vitamin H (biotin) metabolism,5,4,1,1,0.18121,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Vitamin E metabolism,54,12,1,1,0.45258,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Tryptophan metabolism,94,39,1,1,0.86319,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,De novo fatty acid biosynthesis,106,5,1,1,0.22124,1,,True
+Supp Table 2,Upregulated in Late OA over Healthy,Fatty Acid Metabolism,63,4,1,1,0.18121,1,,True
+Supp Table 2,Upregulated in Late OA over Healthy,Xenobiotics metabolism,110,34,1,1,0.82255,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Saturated fatty acids beta-oxidation,36,4,1,1,0.18121,1,,True
+Supp Table 2,Upregulated in Late OA over Healthy,Vitamin B3 (nicotinate and nicotinamide) metabolism,28,12,1,1,0.45258,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Purine metabolism,80,38,1,1,0.85587,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Vitamin B6 (pyridoxine) metabolism,11,4,1,1,0.18121,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Nitrogen metabolism,6,4,1,1,0.18121,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Beta-Alanine metabolism,20,11,1,1,0.42421,1,,False
+Supp Table 2,Upregulated in Late OA over Healthy,Selenoamino acid metabolism,35,14,1,1,0.50528,1,,False

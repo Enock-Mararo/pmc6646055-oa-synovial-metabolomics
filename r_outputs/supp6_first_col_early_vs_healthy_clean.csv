@@ -1,0 +1,9 @@
+disease_stage_context,lipid_headclass,top_sig_hits,top_neg_log10_fet,min_fet,n_pathways_collapsed,stage_label,headclass_ord
+Early OA (Grades I-II) vs. Healthy (Grade 0),Acylcarnitines (Beta-Oxidation),1,0.14275195792909717,0.71986000000000006,1,"Early OA (Grades I-II)
+vs. Healthy (Grade 0)",Acylcarnitines (Beta-Oxidation)
+Early OA (Grades I-II) vs. Healthy (Grade 0),Eicosanoids / Oxylipins,8,3.4401173036937154,3.6298e-4,3,"Early OA (Grades I-II)
+vs. Healthy (Grade 0)",Eicosanoids / Oxylipins
+Early OA (Grades I-II) vs. Healthy (Grade 0),Fatty Acids & PUFAs (Catabolism/Remodeling),1,0.36554288318305744,0.43098,2,"Early OA (Grades I-II)
+vs. Healthy (Grade 0)",Fatty Acids & PUFAs (Catabolism/Remodeling)
+Early OA (Grades I-II) vs. Healthy (Grade 0),Glycosphingolipids (Headgroup Series),1,0.6101077445579373,0.24541,5,"Early OA (Grades I-II)
+vs. Healthy (Grade 0)",Glycosphingolipids (Headgroup Series)

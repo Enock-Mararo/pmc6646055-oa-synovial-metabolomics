@@ -1,0 +1,129 @@
+source_sheet,comparison_block,m_z,vip,m_z_1,vip_1,mass,identity,adduct,mass_difference,lipid_related_hit,query_mass,matched_compound,matched_form,mass_diff,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,hits_sig_num,fet_num,gamma_num
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,16,8,0.0022174,0.00036298,0.00015807,NA,8,3.6298e-4,1.5807e-4
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,16,7,0.023556,0.0057075,0.00028173,NA,7,0.0057075,2.8173e-4
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,7,0.035412,0.010037,0.00019128,NA,7,0.010037,1.9128e-4
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from dihomo gama-linoleic acid,11,2,2,0.24348,0.017101,0.00064534,NA,2,0.017101,6.4534e-4
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,3,0.15583,0.021457,0.00070358,NA,3,0.021457,7.0358e-4
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from dihomo gama-linoleic acid,11,2,2,0.28027,0.02316,0.0011742,NA,2,0.02316,0.0011742
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,7,4,0.12027,0.024825,0.00058063,NA,4,0.024825,5.8063e-4
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,16,5,0.1762,0.062681,0.00037052,NA,5,0.062681,3.7052e-4
+Supp Table 2,Downregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,2,0.34911,0.069631,0.040911,NA,2,0.069631,0.040911
+Supp Table 2,Downregulated in Late OA Phenotype L1 (Upregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.08574,1,NA,1,0.08574,1
+Supp Table 2,Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,"Fatty acid oxidation, peroxisome",28,2,1,1,0.12841,1,NA,1,0.12841,1
+Supp Table 2,Downregulated in Late OA Phenotype L1 (Upregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,7,1,1,0.14541,1,NA,1,0.14541,1
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Polyunsaturated fatty acid biosynthesis,21,1,1,1,0.15265,1,NA,1,0.15265,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,3,0.4885,0.15682,0.0033608,NA,3,0.15682,0.0033608
+Supp Table 3,Cluster 1 Pathway Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,2,0.52839,0.16108,0.0057446,NA,2,0.16108,0.0057446
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,5,0.35947,0.17719,0.0018502,NA,5,0.17719,0.0018502
+Supp Table 2,Upregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,1,1,0.18121,1,NA,1,0.18121,1
+Supp Table 2,Upregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,1,1,0.18121,1,NA,1,0.18121,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,13,4,0.42334,0.1961,0.0017749,NA,4,0.1961,0.0017749
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,3,0.50209,0.21296,0.0028888,NA,3,0.21296,0.0028888
+Supp Table 2,Upregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,De novo fatty acid biosynthesis,106,5,1,1,0.22124,1,NA,1,0.22124,1
+Supp Table 2,Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.24057,1,NA,1,0.24057,1
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - lactoseries,14,2,1,1,0.24541,1,NA,1,0.24541,1
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - neolactoseries,16,2,1,1,0.24541,1,NA,1,0.24541,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from dihomo gama-linoleic acid,11,2,1,1,0.25315,1,NA,1,0.25315,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,13,3,0.53888,0.25343,0.0048918,NA,3,0.25343,0.0048918
+Supp Table 2,Downregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,1,1,0.25489,1,NA,1,0.25489,1
+Supp Table 2,Downregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,1,1,0.25489,1,NA,1,0.25489,1
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from dihomo gama-linoleic acid,11,2,1,1,0.26327,1,NA,1,0.26327,1
+Supp Table 2,Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,16,2,0.66354,0.28765,0.0078615,NA,2,0.28765,0.0078615
+Supp Table 3,Cluster 1 Pathway Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,1,1,0.28765,1,NA,1,0.28765,1
+Supp Table 3,Cluster 1 Pathway Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,1,1,0.28765,1,NA,1,0.28765,1
+Supp Table 2,Upregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,2,0.66537,0.29614,0.013205,NA,2,0.29614,0.013205
+Supp Table 2,Downregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.30302,1,NA,1,0.30302,1
+Supp Table 2,Downregulated in Late OA Phenotype L1 (Upregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.30302,1,NA,1,0.30302,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - lactoseries,14,2,1,1,0.33014,1,NA,1,0.33014,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - neolactoseries,16,2,1,1,0.33014,1,NA,1,0.33014,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from dihomo gama-linoleic acid,11,2,1,1,0.33014,1,NA,1,0.33014,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,20,9,0.50783,0.33391,0.0037789,NA,9,0.33391,0.0037789
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - lactoseries,14,2,1,1,0.33551,1,NA,1,0.33551,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - neolactoseries,16,2,1,1,0.33551,1,NA,1,0.33551,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,"Fatty acid oxidation, peroxisome",28,2,1,1,0.33551,1,NA,1,0.33551,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty acid activation,74,2,1,1,0.33551,1,NA,1,0.33551,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,4,0.58639,0.34049,0.0082138,NA,4,0.34049,0.0082138
+Supp Table 3,Cluster 6,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,6,2,0.74334,0.35337,0.014048,NA,2,0.35337,0.014048
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,De novo fatty acid biosynthesis,106,3,1,1,0.35479,1,NA,1,0.35479,1
+Supp Table 2,Upregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.36309,1,NA,1,0.36309,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Di-unsaturated fatty acid beta-oxidation,26,1,1,1,0.38053,1,NA,1,0.38053,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty acid activation,74,1,1,1,0.38053,1,NA,1,0.38053,1
+Supp Table 2,Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,7,1,1,0.3827,1,NA,1,0.3827,1
+Supp Table 3,Cluster 6,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,20,5,0.60023,0.38538,0.0056794,NA,5,0.38538,0.0056794
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.39958,1,NA,1,0.39958,1
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,1,1,0.39958,1,NA,1,0.39958,1
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,1,1,0.39958,1,NA,1,0.39958,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,6,3,0.73385,0.41521,0.016325,NA,3,0.41521,0.016325
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,4,0.65253,0.42025,0.0085143,NA,4,0.42025,0.0085143
+Supp Table 2,Downregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,2,0.76793,0.42025,0.017103,NA,2,0.42025,0.017103
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.43098,1,NA,1,0.43098,1
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,1,1,0.43098,1,NA,1,0.43098,1
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,1,1,0.43098,1,NA,1,0.43098,1
+Supp Table 2,Downregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,1,1,0.43275,1,NA,1,0.43275,1
+Supp Table 2,Downregulated in Late OA Phenotype L1 (Upregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,1,1,0.43275,1,NA,1,0.43275,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.44273,1,NA,1,0.44273,1
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,1,1,0.45763,1,NA,1,0.45763,1
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,1,1,0.45763,1,NA,1,0.45763,1
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,13,2,0.80753,0.47281,0.021782,NA,2,0.47281,0.021782
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.4851,1,NA,1,0.4851,1
+Supp Table 2,Downregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.48516,1,NA,1,0.48516,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,2,0.85214,0.49109,0.04015,NA,2,0.49109,0.04015
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,2,0.85214,0.49109,0.04015,NA,2,0.49109,0.04015
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,20,3,0.77479,0.52478,0.023062,NA,3,0.52478,0.023062
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,6,1,1,0.53532,1,NA,1,0.53532,1
+Supp Table 2,Downregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,2,0.83979,0.53976,0.028614,NA,2,0.53976,0.028614
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,4,0.75684,0.54579,0.022585,NA,4,0.54579,0.022585
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.55188,1,NA,1,0.55188,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Fatty Acid Metabolism,63,4,1,1,0.55188,1,NA,1,0.55188,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Saturated fatty acids beta-oxidation,36,4,1,1,0.55188,1,NA,1,0.55188,1
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,De novo fatty acid biosynthesis,106,5,1,1,0.56405,1,NA,1,0.56405,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,6,1,1,0.58458,1,NA,1,0.58458,1
+Supp Table 3,Cluster 6,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.59851,1,NA,1,0.59851,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - lactoseries,14,2,1,1,0.61661,1,NA,1,0.61661,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - neolactoseries,16,2,1,1,0.61661,1,NA,1,0.61661,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,"Fatty acid oxidation, peroxisome",28,2,1,1,0.61661,1,NA,1,0.61661,1
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,22,3,0.83901,0.62326,0.032157,NA,3,0.62326,0.032157
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,7,1,1,0.62787,1,NA,1,0.62787,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,De novo fatty acid biosynthesis,106,5,1,1,0.64075,1,NA,1,0.64075,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,2,0.90308,0.66267,0.066304,NA,2,0.66267,0.066304
+Supp Table 3,Cluster 6,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,3,0.86667,0.66393,0.035108,NA,3,0.66393,0.035108
+Supp Table 2,Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.66991,1,NA,1,0.66991,1
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,7,1,1,0.68768,1,NA,1,0.68768,1
+Supp Table 2,Downregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.69428,1,NA,1,0.69428,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid biosynthesis - ganglioseries,62,6,1,1,0.70061,1,NA,1,0.70061,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,4,0.86692,0.70762,0.057727,NA,4,0.70762,0.057727
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.71986,1,NA,1,0.71986000000000006,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.73309,1,NA,1,0.73309,1
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,20,3,0.9015,0.7346,0.054259,NA,3,0.7346,0.054259
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,3,0.9015,0.7346,0.054259,NA,3,0.7346,0.054259
+Supp Table 3,Cluster 1 Pathway Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.74576,1,NA,1,0.74576,1
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.7486,1,NA,1,0.7486,1
+Supp Table 2,Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,1,1,0.7506,1,NA,1,0.7506,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,De novo fatty acid biosynthesis,106,3,1,1,0.76293,1,NA,1,0.76293,1
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.77643,1,NA,1,0.77643,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,2,0.94643,0.78035,0.1066,NA,2,0.78035,0.1066
+Supp Table 2,Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,22,1,1,0.78333,1,NA,1,0.78333,1
+Supp Table 2,Downregulated in Late OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,22,1,1,0.80509,1,NA,1,0.80509,1
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,22,2,0.95524,0.80793,0.11559,NA,2,0.80793,0.11559
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,2,0.95979,0.81861,0.10886,NA,2,0.81861,0.10886
+Supp Table 3,Cluster 1 Pathway Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,20,1,1,0.82044,1,NA,1,0.82044,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.84233,1,NA,1,0.84233,1
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.87256,1,NA,1,0.87256,1
+Supp Table 3,Cluster 6,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,1,1,0.87279,1,NA,1,0.87279,1
+Supp Table 2,Downregulated in Early OA over Healthy,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.89687,1,NA,1,0.89687,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Carnitine shuttle,72,9,2,0.98672,0.91375,0.20537,NA,2,0.91375,0.20537
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,4,0.97423,0.91515,0.1561,NA,4,0.91515,0.1561
+Supp Table 3,Cluster 2 Enrichment,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,21,2,0.98553,0.91884,0.17812,NA,2,0.91884,0.17812
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,20,1,1,0.92448,1,NA,1,0.92448,1
+Supp Table 3,Cluster 4,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,1,1,0.92448,1,NA,1,0.92448,1
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycosphingolipid metabolism,67,16,1,1,0.93106,1,NA,1,0.93106,1
+Supp Table 3,Cluster 6,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,13,1,1,0.94963,1,NA,1,0.94963,1
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,1,1,0.95444,1,NA,1,0.95444,1
+Supp Table 3,Cluster 3,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,21,1,1,0.95549,1,NA,1,0.95549,1
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,16,1,1,0.96306,1,NA,1,0.96306,1
+Supp Table 2,Upregulated in Late OA over Early OA,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,22,1,1,0.97506,1,NA,1,0.97506,1
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Glycerophospholipid metabolism,156,25,1,1,0.9792,1,NA,1,0.9792,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Leukotriene metabolism,92,13,2,0.9981,0.98302,0.34056,NA,2,0.98302,0.34056
+Supp Table 3,Cluster 6,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,21,1,1,0.99225,1,NA,1,0.99225,1
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Prostaglandin formation from arachidonate,78,20,2,0.99994,0.9992,0.52939,NA,2,0.9992,0.52939
+Supp Table 3,Cluster 5,NA,NA,NA,NA,NA,NA,NA,NA,True,NA,NA,NA,NA,Arachidonic acid metabolism,95,21,1,1,0.99996,1,NA,1,0.99996,1

@@ -1,0 +1,52 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 3,Cluster 3,Porphyrin metabolism,43,14,7,0.0060862,0.001045,0.00024043,,False
+Supp Table 3,Cluster 3,Galactose metabolism,41,25,5,0.43834,0.24273,0.0026817,,False
+Supp Table 3,Cluster 3,N-Glycan Degradation,16,5,2,0.51466,0.13846,0.0042231,,False
+Supp Table 3,Cluster 3,Leukotriene metabolism,92,13,3,0.53888,0.25343,0.0048918,,True
+Supp Table 3,Cluster 3,C21-steroid hormone biosynthesis and metabolism,112,29,5,0.56177,0.35622,0.0056287,,False
+Supp Table 3,Cluster 3,Vitamin B5 - CoA biosynthesis from pantothenate,12,6,2,0.58029,0.18989,0.0063129,,False
+Supp Table 3,Cluster 3,Xenobiotics metabolism,110,25,4,0.67558,0.44723,0.011617,,False
+Supp Table 3,Cluster 3,Vitamin E metabolism,54,8,2,0.68634,0.29733,0.012476,,False
+Supp Table 3,Cluster 3,Glycerophospholipid metabolism,156,20,3,0.77479,0.52478,0.023062,,True
+Supp Table 3,Cluster 3,Vitamin B3 (nicotinate and nicotinamide) metabolism,28,11,2,0.79771,0.45276,0.027328,,False
+Supp Table 3,Cluster 3,Bile acid biosynthesis,82,13,2,0.84918,0.54523,0.040981,,False
+Supp Table 3,Cluster 3,Fructose and mannose metabolism,33,13,2,0.84918,0.54523,0.040981,,False
+Supp Table 3,Cluster 3,Methionine and cysteine metabolism,94,24,3,0.85631,0.65495,0.043494,,False
+Supp Table 3,Cluster 3,Aminosugars metabolism,69,14,2,0.86982,0.58728,0.048831,,False
+Supp Table 3,Cluster 3,Androgen and estrogen biosynthesis and metabolism,95,15,2,0.88766,0.62642,0.057293,,False
+Supp Table 3,Cluster 3,Glycosphingolipid metabolism,67,16,2,0.90308,0.66267,0.066304,,True
+Supp Table 3,Cluster 3,Sialic acid metabolism,107,17,2,0.9164,0.69608,0.075803,,False
+Supp Table 3,Cluster 3,Prostaglandin formation from arachidonate,78,20,2,0.94643,0.78035,0.1066,,True
+Supp Table 3,Cluster 3,Urea cycle/amino group metabolism,85,35,3,0.96217,0.87814,0.13219,,False
+Supp Table 3,Cluster 3,Tyrosine metabolism,160,47,4,0.96553,0.905,0.13918,,False
+Supp Table 3,Cluster 3,Purine metabolism,80,27,2,0.9812,0.90251,0.18523,,False
+Supp Table 3,Cluster 3,Arginine and Proline Metabolism,45,27,2,0.9812,0.90251,0.18523,,False
+Supp Table 3,Cluster 3,Tryptophan metabolism,94,31,2,0.98972,0.94032,0.23076,,False
+Supp Table 3,Cluster 3,"Glycine, serine, alanine and threonine metabolism",88,33,2,0.99241,0.95359,0.25315,,False
+Supp Table 3,Cluster 3,Aspartate and asparagine metabolism,114,56,3,0.99773,0.98905,0.3373,,False
+Supp Table 3,Cluster 3,Vitamin D3 (cholecalciferol) metabolism,16,2,1,1,0.25315,1,,False
+Supp Table 3,Cluster 3,Hyaluronan Metabolism,8,2,1,1,0.25315,1,,False
+Supp Table 3,Cluster 3,Glycolysis and Gluconeogenesis,49,16,1,1,0.90572,1,,False
+Supp Table 3,Cluster 3,Glycosphingolipid biosynthesis - ganglioseries,62,6,1,1,0.58458,1,,True
+Supp Table 3,Cluster 3,Chondroitin sulfate degradation,37,5,1,1,0.5188,1,,False
+Supp Table 3,Cluster 3,Squalene and cholesterol biosynthesis,55,8,1,1,0.69061,1,,False
+Supp Table 3,Cluster 3,Keratan sulfate degradation,68,4,1,1,0.44273,1,,False
+Supp Table 3,Cluster 3,Carnitine shuttle,72,9,1,1,0.73309,1,,True
+Supp Table 3,Cluster 3,Alkaloid biosynthesis II,10,4,1,1,0.44273,1,,False
+Supp Table 3,Cluster 3,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.44273,1,,True
+Supp Table 3,Cluster 3,Histidine metabolism,33,11,1,1,0.8015,1,,False
+Supp Table 3,Cluster 3,Biopterin metabolism,22,7,1,1,0.64145,1,,False
+Supp Table 3,Cluster 3,De novo fatty acid biosynthesis,106,3,1,1,0.35479,1,,True
+Supp Table 3,Cluster 3,Vitamin A (retinol) metabolism,67,4,1,1,0.44273,1,,False
+Supp Table 3,Cluster 3,CoA Catabolism,7,2,1,1,0.25315,1,,False
+Supp Table 3,Cluster 3,Heparan sulfate degradation,34,5,1,1,0.5188,1,,False
+Supp Table 3,Cluster 3,Alanine and Aspartate Metabolism,30,16,1,1,0.90572,1,,False
+Supp Table 3,Cluster 3,Arachidonic acid metabolism,95,21,1,1,0.95549,1,,True
+Supp Table 3,Cluster 3,Phosphatidylinositol phosphate metabolism,59,12,1,1,0.82888,1,,False
+Supp Table 3,Cluster 3,Vitamin B12 (cyanocobalamin) metabolism,9,1,1,1,0.13569,1,,False
+Supp Table 3,Cluster 3,Carbon fixation,10,5,1,1,0.5188,1,,False
+Supp Table 3,Cluster 3,Ubiquinone Biosynthesis,10,1,1,1,0.13569,1,,False
+Supp Table 3,Cluster 3,Prostaglandin formation from dihomo gama-linoleic acid,11,2,1,1,0.25315,1,,True
+Supp Table 3,Cluster 3,Starch and Sucrose Metabolism,33,9,1,1,0.73309,1,,False
+Supp Table 3,Cluster 3,Pentose phosphate pathway,37,17,1,1,0.91882,1,,False
+Supp Table 3,Cluster 3,Lysine metabolism,52,17,1,1,0.91882,1,,False

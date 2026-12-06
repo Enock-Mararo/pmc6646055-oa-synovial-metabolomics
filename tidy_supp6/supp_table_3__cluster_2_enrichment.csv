@@ -1,0 +1,69 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 3,Cluster 2 Enrichment,Vitamin E metabolism,54,8,4,0.15959,0.039833,0.0003737,,False
+Supp Table 3,Cluster 2 Enrichment,Lysine metabolism,52,17,6,0.17484,0.069224,0.000408,,False
+Supp Table 3,Cluster 2 Enrichment,Phosphatidylinositol phosphate metabolism,59,12,4,0.36994,0.15672,0.0012845,,False
+Supp Table 3,Cluster 2 Enrichment,Leukotriene metabolism,92,13,4,0.42334,0.1961,0.0017749,,True
+Supp Table 3,Cluster 2 Enrichment,Carnitine shuttle,72,9,3,0.50209,0.21296,0.0028888,,True
+Supp Table 3,Cluster 2 Enrichment,Vitamin B6 (pyridoxine) metabolism,11,4,2,0.54863,0.15246,0.003879,,False
+Supp Table 3,Cluster 2 Enrichment,Glutathione Metabolism,19,10,3,0.56217,0.26612,0.0042311,,False
+Supp Table 3,Cluster 2 Enrichment,Glutamate metabolism,15,10,3,0.56217,0.26612,0.0042311,,False
+Supp Table 3,Cluster 2 Enrichment,Urea cycle/amino group metabolism,85,35,7,0.62569,0.45577,0.0064121,,False
+Supp Table 3,Cluster 2 Enrichment,Bile acid biosynthesis,82,13,3,0.7105,0.42902,0.011472,,False
+Supp Table 3,Cluster 2 Enrichment,"Glycine, serine, alanine and threonine metabolism",88,33,6,0.73924,0.57186,0.014103,,False
+Supp Table 3,Cluster 2 Enrichment,Arginine and Proline Metabolism,45,27,5,0.74716,0.5606,0.014945,,False
+Supp Table 3,Cluster 2 Enrichment,Porphyrin metabolism,43,14,3,0.74972,0.48109,0.015229,,False
+Supp Table 3,Cluster 2 Enrichment,Androgen and estrogen biosynthesis and metabolism,95,15,3,0.78433,0.53085,0.019759,,False
+Supp Table 3,Cluster 2 Enrichment,Butanoate metabolism,34,15,3,0.78433,0.53085,0.019759,,False
+Supp Table 3,Cluster 2 Enrichment,Ascorbate (Vitamin C) and Aldarate Metabolism,29,8,2,0.79733,0.44156,0.021857,,False
+Supp Table 3,Cluster 2 Enrichment,Drug metabolism - cytochrome P450,53,24,4,0.83756,0.66069,0.030278,,False
+Supp Table 3,Cluster 2 Enrichment,Tryptophan metabolism,94,31,5,0.84046,0.6916,0.031027,,False
+Supp Table 3,Cluster 2 Enrichment,Histidine metabolism,33,11,2,0.88922,0.62182,0.048076,,False
+Supp Table 3,Cluster 2 Enrichment,Vitamin B3 (nicotinate and nicotinamide) metabolism,28,11,2,0.88922,0.62182,0.048076,,False
+Supp Table 3,Cluster 2 Enrichment,Glycerophospholipid metabolism,156,20,3,0.9015,0.7346,0.054259,,True
+Supp Table 3,Cluster 2 Enrichment,Prostaglandin formation from arachidonate,78,20,3,0.9015,0.7346,0.054259,,True
+Supp Table 3,Cluster 2 Enrichment,C21-steroid hormone biosynthesis and metabolism,112,29,4,0.91921,0.80372,0.065319,,False
+Supp Table 3,Cluster 2 Enrichment,Fructose and mannose metabolism,33,13,2,0.92606,0.71515,0.070495,,False
+Supp Table 3,Cluster 2 Enrichment,Methionine and cysteine metabolism,94,24,3,0.94931,0.84198,0.093801,,False
+Supp Table 3,Cluster 2 Enrichment,Glycolysis and Gluconeogenesis,49,16,2,0.95979,0.81861,0.10886,,False
+Supp Table 3,Cluster 2 Enrichment,Glycosphingolipid metabolism,67,16,2,0.95979,0.81861,0.10886,,True
+Supp Table 3,Cluster 2 Enrichment,"Valine, leucine and isoleucine degradation",65,17,2,0.9672,0.84484,0.12242,,False
+Supp Table 3,Cluster 2 Enrichment,Purine metabolism,80,27,3,0.96971,0.8959,0.12779,,False
+Supp Table 3,Cluster 2 Enrichment,Tyrosine metabolism,160,47,5,0.98217,0.95088,0.16388,,False
+Supp Table 3,Cluster 2 Enrichment,Aspartate and asparagine metabolism,114,56,6,0.98496,0.96136,0.17551,,False
+Supp Table 3,Cluster 2 Enrichment,Arachidonic acid metabolism,95,21,2,0.98553,0.91884,0.17812,,True
+Supp Table 3,Cluster 2 Enrichment,Galactose metabolism,41,25,2,0.99365,0.95881,0.23353,,False
+Supp Table 3,Cluster 2 Enrichment,Pyrimidine metabolism,70,25,2,0.99365,0.95881,0.23353,,False
+Supp Table 3,Cluster 2 Enrichment,Hyaluronan Metabolism,8,2,1,1,0.33014,1,,False
+Supp Table 3,Cluster 2 Enrichment,N-Glycan biosynthesis,48,6,1,1,0.70061,1,,False
+Supp Table 3,Cluster 2 Enrichment,Glycosphingolipid biosynthesis - ganglioseries,62,6,1,1,0.70061,1,,True
+Supp Table 3,Cluster 2 Enrichment,C5-Branched dibasic acid metabolism,10,3,1,1,0.45202,1,,False
+Supp Table 3,Cluster 2 Enrichment,Pyruvate Metabolism,20,7,1,1,0.75541,1,,False
+Supp Table 3,Cluster 2 Enrichment,Chondroitin sulfate degradation,37,5,1,1,0.63366,1,,False
+Supp Table 3,Cluster 2 Enrichment,Putative anti-Inflammatory metabolites formation from EPA,27,1,1,1,0.18142,1,,False
+Supp Table 3,Cluster 2 Enrichment,Alkaloid biosynthesis II,10,4,1,1,0.55188,1,,False
+Supp Table 3,Cluster 2 Enrichment,Vitamin B1 (thiamin) metabolism,20,3,1,1,0.45202,1,,False
+Supp Table 3,Cluster 2 Enrichment,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.55188,1,,True
+Supp Table 3,Cluster 2 Enrichment,Glycosphingolipid biosynthesis - lactoseries,14,2,1,1,0.33014,1,,True
+Supp Table 3,Cluster 2 Enrichment,Propanoate metabolism,31,10,1,1,0.8669,1,,False
+Supp Table 3,Cluster 2 Enrichment,Blood Group Biosynthesis,44,2,1,1,0.33014,1,,False
+Supp Table 3,Cluster 2 Enrichment,Biopterin metabolism,22,7,1,1,0.75541,1,,False
+Supp Table 3,Cluster 2 Enrichment,Vitamin B9 (folate) metabolism,33,6,1,1,0.70061,1,,False
+Supp Table 3,Cluster 2 Enrichment,Glyoxylate and Dicarboxylate Metabolism,12,3,1,1,0.45202,1,,False
+Supp Table 3,Cluster 2 Enrichment,Vitamin A (retinol) metabolism,67,4,1,1,0.55188,1,,False
+Supp Table 3,Cluster 2 Enrichment,Fatty Acid Metabolism,63,4,1,1,0.55188,1,,True
+Supp Table 3,Cluster 2 Enrichment,Xenobiotics metabolism,110,25,1,1,0.99394,1,,False
+Supp Table 3,Cluster 2 Enrichment,Saturated fatty acids beta-oxidation,36,4,1,1,0.55188,1,,True
+Supp Table 3,Cluster 2 Enrichment,Glycosphingolipid biosynthesis - neolactoseries,16,2,1,1,0.33014,1,,True
+Supp Table 3,Cluster 2 Enrichment,Heparan sulfate degradation,34,5,1,1,0.63366,1,,False
+Supp Table 3,Cluster 2 Enrichment,Alanine and Aspartate Metabolism,30,16,1,1,0.96094,1,,False
+Supp Table 3,Cluster 2 Enrichment,TCA cycle,31,9,1,1,0.83692,1,,False
+Supp Table 3,Cluster 2 Enrichment,Pentose and Glucuronate Interconversions,15,7,1,1,0.75541,1,,False
+Supp Table 3,Cluster 2 Enrichment,Vitamin B12 (cyanocobalamin) metabolism,9,1,1,1,0.18142,1,,False
+Supp Table 3,Cluster 2 Enrichment,Carbon fixation,10,5,1,1,0.63366,1,,False
+Supp Table 3,Cluster 2 Enrichment,Ubiquinone Biosynthesis,10,1,1,1,0.18142,1,,False
+Supp Table 3,Cluster 2 Enrichment,Nitrogen metabolism,6,4,1,1,0.55188,1,,False
+Supp Table 3,Cluster 2 Enrichment,Drug metabolism - other enzymes,31,8,1,1,0.80024,1,,False
+Supp Table 3,Cluster 2 Enrichment,Aminosugars metabolism,69,14,1,1,0.94115,1,,False
+Supp Table 3,Cluster 2 Enrichment,Beta-Alanine metabolism,20,10,1,1,0.8669,1,,False
+Supp Table 3,Cluster 2 Enrichment,Prostaglandin formation from dihomo gama-linoleic acid,11,2,1,1,0.33014,1,,True
+Supp Table 3,Cluster 2 Enrichment,Selenoamino acid metabolism,35,9,1,1,0.83692,1,,False

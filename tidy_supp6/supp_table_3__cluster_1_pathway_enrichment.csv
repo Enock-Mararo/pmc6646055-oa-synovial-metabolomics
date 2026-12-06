@@ -1,0 +1,49 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 3,Cluster 1 Pathway Enrichment,"Glycine, serine, alanine and threonine metabolism",88,33,5,0.26397,0.12007,0.001719,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Porphyrin metabolism,43,14,3,0.3082,0.096978,0.0020876,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Vitamin B5 - CoA biosynthesis from pantothenate,12,6,2,0.39341,0.078454,0.0030578,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Ascorbate (Vitamin C) and Aldarate Metabolism,29,8,2,0.48705,0.13193,0.0047166,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Drug metabolism - other enzymes,31,8,2,0.48705,0.13193,0.0047166,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Carnitine shuttle,72,9,2,0.52839,0.16108,0.0057446,,True
+Supp Table 3,Cluster 1 Pathway Enrichment,Selenoamino acid metabolism,35,9,2,0.52839,0.16108,0.0057446,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Pyrimidine metabolism,70,25,3,0.60763,0.33077,0.0084912,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Phosphatidylinositol phosphate metabolism,59,12,2,0.63377,0.25345,0.0097031,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Purine metabolism,80,27,3,0.65078,0.37733,0.010598,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Bile acid biosynthesis,82,13,2,0.66346,0.28486,0.011328,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Lysine metabolism,52,17,2,0.76036,0.40781,0.019393,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Urea cycle/amino group metabolism,85,35,3,0.78727,0.55319,0.022788,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Arginine and Proline Metabolism,45,27,2,0.89843,0.6611,0.049349,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Tyrosine metabolism,160,47,3,0.90568,0.7556,0.052433,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,C21-steroid hormone biosynthesis and metabolism,112,29,2,0.91459,0.70025,0.056657,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Tryptophan metabolism,94,31,2,0.92822,0.73566,0.064283,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Aspartate and asparagine metabolism,114,56,3,0.95088,0.85432,0.081704,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Hyaluronan Metabolism,8,2,1,1,0.15577,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Sialic acid metabolism,107,17,1,1,0.76689,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Chondroitin sulfate degradation,37,5,1,1,0.34578,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Hexose phosphorylation,20,9,1,1,0.53519,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Vitamin B2 (riboflavin) metabolism,8,1,1,1,0.081121,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Squalene and cholesterol biosynthesis,55,8,1,1,0.49363,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Galactose metabolism,41,25,1,1,0.88411,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Histidine metabolism,33,11,1,1,0.60853,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Propanoate metabolism,31,10,1,1,0.57341,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Vitamin E metabolism,54,8,1,1,0.49363,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Vitamin B9 (folate) metabolism,33,6,1,1,0.39925,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Glyoxylate and Dicarboxylate Metabolism,12,3,1,1,0.22446,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Fatty Acid Metabolism,63,4,1,1,0.28765,1,,True
+Supp Table 3,Cluster 1 Pathway Enrichment,Saturated fatty acids beta-oxidation,36,4,1,1,0.28765,1,,True
+Supp Table 3,Cluster 1 Pathway Enrichment,CoA Catabolism,7,2,1,1,0.15577,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Vitamin B3 (nicotinate and nicotinamide) metabolism,28,11,1,1,0.60853,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Heparan sulfate degradation,34,5,1,1,0.34578,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Alanine and Aspartate Metabolism,30,16,1,1,0.74576,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Glutathione Metabolism,19,10,1,1,0.57341,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,TCA cycle,31,9,1,1,0.53519,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Glycosphingolipid metabolism,67,16,1,1,0.74576,1,,True
+Supp Table 3,Cluster 1 Pathway Enrichment,Glycerophospholipid metabolism,156,20,1,1,0.82044,1,,True
+Supp Table 3,Cluster 1 Pathway Enrichment,Glutamate metabolism,15,10,1,1,0.57341,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Vitamin B6 (pyridoxine) metabolism,11,4,1,1,0.28765,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Pentose and Glucuronate Interconversions,15,7,1,1,0.44841,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Carbon fixation,10,5,1,1,0.34578,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Nitrogen metabolism,6,4,1,1,0.28765,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Aminosugars metabolism,69,14,1,1,0.69773,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Beta-Alanine metabolism,20,10,1,1,0.57341,1,,False
+Supp Table 3,Cluster 1 Pathway Enrichment,Methionine and cysteine metabolism,94,24,1,1,0.87347,1,,False

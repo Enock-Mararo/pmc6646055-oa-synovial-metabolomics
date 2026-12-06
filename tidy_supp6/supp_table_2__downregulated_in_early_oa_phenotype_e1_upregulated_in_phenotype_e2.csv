@@ -1,0 +1,72 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Phosphatidylinositol phosphate metabolism,59,21,10,0.0075115,0.0019394,0.00031787,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Chondroitin sulfate degradation,37,6,4,0.079143,0.012415,0.00046556,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Heparan sulfate degradation,34,6,4,0.079143,0.012415,0.00046556,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glycosphingolipid biosynthesis - ganglioseries,62,7,4,0.12027,0.024825,0.00058063,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Galactose metabolism,41,29,9,0.14488,0.069145,0.00066311,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Hexose phosphorylation,20,16,6,0.15343,0.057204,0.0006945,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glycosphingolipid biosynthesis - globoseries,16,4,3,0.15583,0.021457,0.00070358,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),N-Glycan Degradation,16,5,3,0.22928,0.04639,0.0010502,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),N-Glycan biosynthesis,48,11,4,0.32807,0.12772,0.0018166,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Hyaluronan Metabolism,8,2,2,0.3337,0.03396,0.001875,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Fructose and mannose metabolism,33,21,6,0.33857,0.17524,0.001927,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Urea cycle/amino group metabolism,85,39,9,0.4273,0.28285,0.0031932,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Keratan sulfate degradation,68,4,2,0.55649,0.15745,0.0068439,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Sialic acid metabolism,107,21,5,0.55741,0.34361,0.0068821,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glycosphingolipid metabolism,67,16,4,0.58639,0.34049,0.0082138,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Vitamin B9 (folate) metabolism,33,11,3,0.62858,0.33173,0.010679,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Starch and Sucrose Metabolism,33,11,3,0.62858,0.33173,0.010679,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Alanine and Aspartate Metabolism,30,17,4,0.63018,0.38673,0.010787,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Tryptophan metabolism,94,39,7,0.75181,0.60194,0.024073,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Selenoamino acid metabolism,35,14,3,0.75995,0.49404,0.025485,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Aminosugars metabolism,69,21,4,0.77252,0.56266,0.027862,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Xenobiotics metabolism,110,34,6,0.7791,0.62209,0.029208,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Histidine metabolism,33,15,3,0.79387,0.54394,0.032525,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Porphyrin metabolism,43,15,3,0.79387,0.54394,0.032525,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Ascorbate (Vitamin C) and Aldarate Metabolism,29,9,2,0.84038,0.51726,0.046412,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glycolysis and Gluconeogenesis,49,25,4,0.86692,0.70762,0.057727,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glycerophospholipid metabolism,156,25,4,0.86692,0.70762,0.057727,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glutathione Metabolism,19,10,2,0.86999,0.57755,0.059255,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glutamate metabolism,15,10,2,0.86999,0.57755,0.059255,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Propanoate metabolism,31,11,2,0.89413,0.63218,0.073423,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Biopterin metabolism,22,11,2,0.89413,0.63218,0.073423,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Beta-Alanine metabolism,20,11,2,0.89413,0.63218,0.073423,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Vitamin B3 (nicotinate and nicotinamide) metabolism,28,12,2,0.91381,0.68117,0.088704,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Pentose and Glucuronate Interconversions,15,12,2,0.91381,0.68117,0.088704,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),"Glycine, serine, alanine and threonine metabolism",88,36,5,0.92196,0.82606,0.096417,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Methionine and cysteine metabolism,94,30,4,0.93552,0.83564,0.11172,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Purine metabolism,80,38,5,0.94059,0.86133,0.11846,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Bile acid biosynthesis,82,27,3,0.97212,0.90221,0.18334,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Pentose phosphate pathway,37,27,3,0.97212,0.90221,0.18334,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Tyrosine metabolism,160,59,7,0.97512,0.94314,0.19325,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Arginine and Proline Metabolism,45,28,3,0.97665,0.91552,0.19879,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Lysine metabolism,52,19,2,0.97972,0.89304,0.21106,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),"Valine, leucine and isoleucine degradation",65,20,2,0.98352,0.9094,0.22905,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Androgen and estrogen biosynthesis and metabolism,95,24,2,0.99284,0.95419,0.29914,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Aspartate and asparagine metabolism,114,62,6,0.99454,0.98425,0.32099,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Pyrimidine metabolism,70,32,2,0.99867,0.98906,0.42515,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Drug metabolism - cytochrome P450,53,34,2,0.99913,0.99244,0.45338,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),C21-steroid hormone biosynthesis and metabolism,112,44,2,0.9999,0.99887,0.57617,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Pyruvate Metabolism,20,8,1,1,0.80621,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Squalene and cholesterol biosynthesis,55,10,1,1,0.87175,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Carnitine shuttle,72,9,1,1,0.84233,1,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Alkaloid biosynthesis II,10,4,1,1,0.5589,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Vitamin B1 (thiamin) metabolism,20,5,1,1,0.64075,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glycosphingolipid biosynthesis - lactoseries,14,2,1,1,0.33551,1,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Parathio degradation,6,3,1,1,0.45854,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Blood Group Biosynthesis,44,2,1,1,0.33551,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Caffeine metabolism,11,8,1,1,0.80621,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Lipoate metabolism,8,2,1,1,0.33551,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),De novo fatty acid biosynthesis,106,5,1,1,0.64075,1,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Butanoate metabolism,34,19,1,1,0.98024,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Glycosphingolipid biosynthesis - neolactoseries,16,2,1,1,0.33551,1,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),"Fatty acid oxidation, peroxisome",28,2,1,1,0.33551,1,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Keratan sulfate biosynthesis,66,2,1,1,0.33551,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),TCA cycle,31,11,1,1,0.89571,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),O-Glycan biosynthesis,16,1,1,1,0.18473,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Vitamin B6 (pyridoxine) metabolism,11,4,1,1,0.5589,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Leukotriene metabolism,92,16,1,1,0.96306,1,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Fatty acid activation,74,2,1,1,0.33551,1,,True
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Carbon fixation,10,6,1,1,0.70748,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Drug metabolism - other enzymes,31,12,1,1,0.91521,1,,False
+Supp Table 2,Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2),Phytanic acid peroxisomal oxidation,34,2,1,1,0.33551,1,,False

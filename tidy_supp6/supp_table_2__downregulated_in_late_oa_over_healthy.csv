@@ -1,0 +1,32 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 2,Downregulated in Late OA over Healthy,Vitamin B6 (pyridoxine) metabolism,11,4,2,0.25132,0.026989,0.00091876,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Vitamin B5 - CoA biosynthesis from pantothenate,12,6,2,0.35252,0.061507,0.0015503,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Lysine metabolism,52,19,3,0.38676,0.14565,0.0018566,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Drug metabolism - cytochrome P450,53,34,3,0.70144,0.43775,0.011101,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Butanoate metabolism,34,19,2,0.75015,0.39453,0.015186,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Prostaglandin formation from arachidonate,78,20,2,0.76793,0.42025,0.017103,,True
+Supp Table 2,Downregulated in Late OA over Healthy,Aspartate and asparagine metabolism,114,62,4,0.82544,0.65612,0.02568,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Glycerophospholipid metabolism,156,25,2,0.83979,0.53976,0.028614,,True
+Supp Table 2,Downregulated in Late OA over Healthy,Methionine and cysteine metabolism,94,30,2,0.88964,0.64163,0.043035,,False
+Supp Table 2,Downregulated in Late OA over Healthy,"Glycine, serine, alanine and threonine metabolism",88,36,2,0.92965,0.73992,0.06338,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Urea cycle/amino group metabolism,85,39,2,0.9439,0.77999,0.074487,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Tyrosine metabolism,160,59,2,0.98785,0.93415,0.15592,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Pyruvate Metabolism,20,8,1,1,0.44556,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Carnitine shuttle,72,9,1,1,0.48516,1,,True
+Supp Table 2,Downregulated in Late OA over Healthy,Alkaloid biosynthesis II,10,4,1,1,0.25489,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Vitamin B1 (thiamin) metabolism,20,5,1,1,0.30787,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Bile acid biosynthesis,82,27,1,1,0.86638,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Vitamin E metabolism,54,12,1,1,0.588,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Tryptophan metabolism,94,39,1,1,0.9465,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Vitamin A (retinol) metabolism,67,13,1,1,0.61756,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,"Valine, leucine and isoleucine degradation",65,20,1,1,0.77345,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Fatty Acid Metabolism,63,4,1,1,0.25489,1,,True
+Supp Table 2,Downregulated in Late OA over Healthy,Xenobiotics metabolism,110,34,1,1,0.92153,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Saturated fatty acids beta-oxidation,36,4,1,1,0.25489,1,,True
+Supp Table 2,Downregulated in Late OA over Healthy,CoA Catabolism,7,2,1,1,0.13665,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Purine metabolism,80,38,1,1,0.94223,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Glutathione Metabolism,19,10,1,1,0.52198,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,Arachidonic acid metabolism,95,22,1,1,0.80509,1,,True
+Supp Table 2,Downregulated in Late OA over Healthy,Glycosphingolipid metabolism,67,16,1,1,0.69428,1,,True
+Supp Table 2,Downregulated in Late OA over Healthy,Arginine and Proline Metabolism,45,28,1,1,0.87613,1,,False
+Supp Table 2,Downregulated in Late OA over Healthy,C21-steroid hormone biosynthesis and metabolism,112,44,1,1,0.9636,1,,False

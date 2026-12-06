@@ -1,0 +1,63 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,lipid_related_hit
+Supp Table 3,Cluster 6,Hexose phosphorylation,20,9,7,0.0030285,0.00031671,0.00022462,False
+Supp Table 3,Cluster 6,Glycolysis and Gluconeogenesis,49,16,6,0.20578,0.085158,0.00063758,False
+Supp Table 3,Cluster 6,Sialic acid metabolism,107,17,6,0.24685,0.1103,0.00079138,False
+Supp Table 3,Cluster 6,Pentose phosphate pathway,37,17,6,0.24685,0.1103,0.00079138,False
+Supp Table 3,Cluster 6,Starch and Sucrose Metabolism,33,9,4,0.26651,0.089003,0.00087823,False
+Supp Table 3,Cluster 6,N-Glycan Degradation,16,5,3,0.26666,0.059983,0.00087893,False
+Supp Table 3,Cluster 6,Carbon fixation,10,5,3,0.26666,0.059983,0.00087893,False
+Supp Table 3,Cluster 6,Glutamate metabolism,15,10,4,0.32803,0.12562,0.0012204,False
+Supp Table 3,Cluster 6,Histidine metabolism,33,11,4,0.38951,0.16743,0.0017045,False
+Supp Table 3,Cluster 6,Phosphatidylinositol phosphate metabolism,59,12,4,0.44955,0.21338,0.002377,False
+Supp Table 3,Cluster 6,Lysine metabolism,52,17,5,0.46048,0.25199,0.0025274,False
+Supp Table 3,Cluster 6,Purine metabolism,80,27,7,0.47314,0.30046,0.0027142,False
+Supp Table 3,Cluster 6,Fructose and mannose metabolism,33,13,4,0.5071,0.26232,0.0032921,False
+Supp Table 3,Cluster 6,Urea cycle/amino group metabolism,85,35,8,0.58295,0.42095,0.0051224,False
+Supp Table 3,Cluster 6,Galactose metabolism,41,25,6,0.5925,0.40025,0.0054223,False
+Supp Table 3,Cluster 6,Pyrimidine metabolism,70,25,6,0.5925,0.40025,0.0054223,False
+Supp Table 3,Cluster 6,Keratan sulfate degradation,68,4,2,0.59552,0.18581,0.0055213,False
+Supp Table 3,Cluster 6,Glycerophospholipid metabolism,156,20,5,0.60023,0.38538,0.0056794,True
+Supp Table 3,Cluster 6,Butanoate metabolism,34,15,4,0.61198,0.36472,0.0060959,False
+Supp Table 3,Cluster 6,Vitamin B3 (nicotinate and nicotinamide) metabolism,28,11,3,0.68615,0.39444,0.0096563,False
+Supp Table 3,Cluster 6,"Valine, leucine and isoleucine degradation",65,17,4,0.70099,0.46671,0.010622,False
+Supp Table 3,Cluster 6,N-Glycan biosynthesis,48,6,2,0.74334,0.35337,0.014048,False
+Supp Table 3,Cluster 6,Glycosphingolipid biosynthesis - ganglioseries,62,6,2,0.74334,0.35337,0.014048,True
+Supp Table 3,Cluster 6,Tryptophan metabolism,94,31,6,0.78587,0.63001,0.018865,False
+Supp Table 3,Cluster 6,Biopterin metabolism,22,7,2,0.79567,0.43345,0.020242,False
+Supp Table 3,Cluster 6,Aminosugars metabolism,69,14,3,0.81016,0.56692,0.022511,False
+Supp Table 3,Cluster 6,Arginine and Proline Metabolism,45,27,5,0.82991,0.67313,0.026132,False
+Supp Table 3,Cluster 6,"Glycine, serine, alanine and threonine metabolism",88,33,6,0.83194,0.6946,0.026547,False
+Supp Table 3,Cluster 6,Glycosphingolipid metabolism,67,16,3,0.86667,0.66393,0.035108,True
+Supp Table 3,Cluster 6,Tyrosine metabolism,160,47,8,0.87296,0.77711,0.037033,False
+Supp Table 3,Cluster 6,Propanoate metabolism,31,10,2,0.89713,0.63662,0.045944,False
+Supp Table 3,Cluster 6,Glutathione Metabolism,19,10,2,0.89713,0.63662,0.045944,False
+Supp Table 3,Cluster 6,Beta-Alanine metabolism,20,10,2,0.89713,0.63662,0.045944,False
+Supp Table 3,Cluster 6,Xenobiotics metabolism,110,25,4,0.91006,0.78403,0.052001,False
+Supp Table 3,Cluster 6,Methionine and cysteine metabolism,94,24,3,0.97066,0.8974,0.10997,False
+Supp Table 3,Cluster 6,Alanine and Aspartate Metabolism,30,16,2,0.9742,0.86965,0.11707,False
+Supp Table 3,Cluster 6,Aspartate and asparagine metabolism,114,56,5,0.9987,0.99523,0.27844,False
+Supp Table 3,Cluster 6,C5-Branched dibasic acid metabolism,10,3,1,1,0.49534,1,False
+Supp Table 3,Cluster 6,Pyruvate Metabolism,20,7,1,1,0.79831,1,False
+Supp Table 3,Cluster 6,Chondroitin sulfate degradation,37,5,1,1,0.68072,1,False
+Supp Table 3,Cluster 6,Putative anti-Inflammatory metabolites formation from EPA,27,1,1,1,0.20354,1,False
+Supp Table 3,Cluster 6,Squalene and cholesterol biosynthesis,55,8,1,1,0.83979,1,False
+Supp Table 3,Cluster 6,Carnitine shuttle,72,9,1,1,0.87279,1,True
+Supp Table 3,Cluster 6,Alkaloid biosynthesis II,10,4,1,1,0.59851,1,False
+Supp Table 3,Cluster 6,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.59851,1,True
+Supp Table 3,Cluster 6,Parathio degradation,6,2,1,1,0.36589,1,False
+Supp Table 3,Cluster 6,Vitamin H (biotin) metabolism,5,3,1,1,0.49534,1,False
+Supp Table 3,Cluster 6,Androgen and estrogen biosynthesis and metabolism,95,15,1,1,0.96838,1,False
+Supp Table 3,Cluster 6,Lipoate metabolism,8,1,1,1,0.20354,1,False
+Supp Table 3,Cluster 6,Drug metabolism - cytochrome P450,53,24,1,1,0.99618,1,False
+Supp Table 3,Cluster 6,Vitamin B9 (folate) metabolism,33,6,1,1,0.74619,1,False
+Supp Table 3,Cluster 6,Glyoxylate and Dicarboxylate Metabolism,12,3,1,1,0.49534,1,False
+Supp Table 3,Cluster 6,Ascorbate (Vitamin C) and Aldarate Metabolism,29,8,1,1,0.83979,1,False
+Supp Table 3,Cluster 6,Heparan sulfate degradation,34,5,1,1,0.68072,1,False
+Supp Table 3,Cluster 6,TCA cycle,31,9,1,1,0.87279,1,False
+Supp Table 3,Cluster 6,Arachidonic acid metabolism,95,21,1,1,0.99225,1,True
+Supp Table 3,Cluster 6,Pentose and Glucuronate Interconversions,15,7,1,1,0.79831,1,False
+Supp Table 3,Cluster 6,Leukotriene metabolism,92,13,1,1,0.94963,1,True
+Supp Table 3,Cluster 6,Vitamin B12 (cyanocobalamin) metabolism,9,1,1,1,0.20354,1,False
+Supp Table 3,Cluster 6,Ubiquinone Biosynthesis,10,1,1,1,0.20354,1,False
+Supp Table 3,Cluster 6,Nitrogen metabolism,6,4,1,1,0.59851,1,False
+Supp Table 3,Cluster 6,Selenoamino acid metabolism,35,9,1,1,0.87279,1,False

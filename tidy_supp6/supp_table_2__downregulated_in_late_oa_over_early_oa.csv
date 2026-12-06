@@ -1,0 +1,18 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 2,Downregulated in Late OA over Early OA,Prostaglandin formation from arachidonate,78,20,2,0.34911,0.069631,0.040911,,True
+Supp Table 2,Downregulated in Late OA over Early OA,Purine metabolism,80,38,2,0.56149,0.20374,0.054905,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Pyruvate Metabolism,20,8,1,1,0.16447,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Sialic acid metabolism,107,21,1,1,0.37821,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Squalene and cholesterol biosynthesis,55,10,1,1,0.20137,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Galactose metabolism,41,29,1,1,0.48272,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Biopterin metabolism,22,11,1,1,0.21924,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,"Glycine, serine, alanine and threonine metabolism",88,36,1,1,0.56027,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Caffeine metabolism,11,8,1,1,0.16447,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Drug metabolism - cytochrome P450,53,34,1,1,0.53932,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Tryptophan metabolism,94,39,1,1,0.59001,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Butanoate metabolism,34,19,1,1,0.34911,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Glycosphingolipid metabolism,67,16,1,1,0.30302,1,,True
+Supp Table 2,Downregulated in Late OA over Early OA,Glycerophospholipid metabolism,156,25,1,1,0.43275,1,,True
+Supp Table 2,Downregulated in Late OA over Early OA,Aspartate and asparagine metabolism,114,62,1,1,0.76229,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Tyrosine metabolism,160,59,1,1,0.74456,1,,False
+Supp Table 2,Downregulated in Late OA over Early OA,Methionine and cysteine metabolism,94,30,1,1,0.49455,1,,False

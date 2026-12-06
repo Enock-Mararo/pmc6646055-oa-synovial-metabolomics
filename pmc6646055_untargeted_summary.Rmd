@@ -1,0 +1,766 @@
+---
+title: "PMC6646055 Complete Untargeted Metabolomics Analysis (Demographics, Distributions, PCA, HCA & Lipid Pathways)"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+# Set global knitr options so code shows cleanly while hiding warnings and startup messages
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+```
+
+## Packages and Folder Paths
+
+```{r load_libraries_and_paths}
+# Load readr to read CSV tables into R
+library(readr)
+# Load dplyr to filter, join, sort, and summarize data frames
+library(dplyr)
+# Load tidyr to reshape wide intensity tables into long tables for plotting
+library(tidyr)
+# Load ggplot2 to draw dotplots, boxplots, and PCA scatter plots
+library(ggplot2)
+# Load tibble to build lookup tables and convert row names into a regular column
+library(tibble)
+
+# Point to the current folder holding the supplement CSVs, tidy_supp6, and Table 1 CSV
+data_dir <- "."
+# Point to the subfolder containing the parsed supplement-6 CSV blocks
+tidy_dir <- file.path(data_dir, "tidy_supp6")
+# Point to the subfolder where plots and summary CSVs will be saved
+out_dir <- file.path(data_dir, "r_outputs")
+# Create the output folder if it does not already exist
+dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
+```
+
+## Cohort Demographics and Age Distribution
+
+```{r load_table1_demographics}
+# Read the cohort-level Table 1 demographics CSV from Carlson et al. (PMC6646055)
+demo_tbl <- read_csv(file.path(data_dir, "pmc6646055_table1_cohort_demographics.csv"), show_col_types = FALSE) %>%
+  # Extract the numeric mean age before "+/-" so ggplot can place each dot on the y-axis
+  mutate(
+    age_mean_num = as.numeric(sub("\\s*\\+/-.*$", "", age_mean_sd)),
+    # Order cohorts from Healthy through Early OA (E1/E2) to Late OA (L1/L2)
+    cohort_order = factor(
+      cohort,
+      levels = c("Healthy", "Early OA", "Phenotype E1", "Phenotype E2", "Late OA", "Phenotype L1", "Phenotype L2")
+    )
+  )
+
+# Print the full demographics table without hiding columns
+print(demo_tbl, width = Inf)
+```
+
+```{r cohort_age_dotplot}
+# Draw a cohort-level dotplot showing mean age (dot), IQR (thick bar), and min-max range (thin line)
+p_age_dot <- ggplot(demo_tbl, aes(x = cohort_order, y = age_mean_num, colour = cohort_order)) +
+  # Draw a thin vertical line from the youngest to oldest donor in each cohort
+  geom_linerange(aes(ymin = age_min, ymax = age_max), linewidth = 0.7, alpha = 0.75) +
+  # Draw a thicker vertical bar spanning the middle 50% of donors (Q1 to Q3)
+  geom_linerange(aes(ymin = age_q1, ymax = age_q3), linewidth = 2.4, alpha = 0.9) +
+  # Place a dot at each cohort's mean age
+  geom_point(size = 3.5) +
+  # Add a text label showing mean age and donor count next to each dot
+  geom_text(aes(label = paste0(age_mean_num, "y (n=", n_donors, ")")), hjust = -0.15, size = 3.0, show.legend = FALSE) +
+  # Add breathing room on the right so labels do not get cut off
+  expand_limits(x = length(levels(demo_tbl$cohort_order)) + 0.8) +
+  # Use a clean minimal background
+  theme_minimal() +
+  # Tilt cohort labels so they do not collide and hide the redundant legend
+  theme(axis.text.x = element_text(angle = 30, hjust = 1), legend.position = "none") +
+  # Add title, subtitle explaining the summary constraint, and axis labels
+  labs(
+    title = "Carlson et al. (PMC6646055) Cohort Age by Stage & Sub-phenotype",
+    subtitle = "Dot = Mean age; thick bar = Q1-Q3 (IQR); thin line = Min-Max (cohort-level summary; no per-donor age in supplements)",
+    x = "Cohort / Phenotype Group",
+    y = "Donor Age (years)"
+  )
+
+# Show the dotplot in the knitted HTML report
+print(p_age_dot)
+# Save the dotplot as a 300-DPI PNG image
+ggsave(file.path(out_dir, "pmc6646055_cohort_age_dotplot.png"), plot = p_age_dot, width = 7.5, height = 4.8, dpi = 300)
+```
+
+## Matrix Preparation for Supplement 4 and Supplement 5
+
+```{r helper_process_matrix}
+# Define a reusable function that turns one processed m/z CSV into plotting, PCA, and HCA objects
+process_processed_matrix <- function(csv_path, cohort_label) {
+  # Read the CSV while keeping original sample names as column headers
+  raw_df <- read_csv(csv_path, show_col_types = FALSE)
+
+  # Build a sample metadata table from column names and row 1 group labels
+  sample_meta <- tibble(
+    # Store each sample column name (skipping column 1, which holds m/z)
+    sample_id = names(raw_df)[-1],
+    # Pull each sample's group label (E/L or E2/L2) from row 1
+    group_label = as.character(unlist(raw_df[1, -1])),
+    # Record which supplement file this sample belongs to
+    cohort = cohort_label
+  )
+
+  # Keep feature rows from row 2 onward and convert m/z values to numbers
+  feat_df <- raw_df[-1, ] %>%
+    # Rename column 1 to mz for clarity
+    rename(mz = 1) %>%
+    # Convert m/z text to numeric numbers
+    mutate(mz = as.numeric(mz)) %>%
+    # Drop rows where m/z is missing or not a valid number
+    filter(!is.na(mz))
+
+  # Stack sample columns into a long table so boxplots can compare group distributions
+  long_df <- feat_df %>%
+    # Convert every sample intensity column to numeric numbers
+    mutate(across(-mz, ~ as.numeric(.x))) %>%
+    # Turn wide sample columns into sample_id and intensity columns
+    pivot_longer(-mz, names_to = "sample_id", values_to = "intensity") %>%
+    # Attach each sample's group label and cohort name
+    left_join(sample_meta, by = "sample_id") %>%
+    # Compress wide intensity ranges with log10(intensity + 1), flooring missing/negative values at 0
+    mutate(log10_int = log10(ifelse(is.na(intensity) | intensity < 0, 0, intensity) + 1))
+
+  # Build a sample-by-feature matrix on the log10(intensity + 1) scale for PCA and HCA
+  mat_features <- feat_df %>%
+    # Remove the mz column so only sample intensities remain
+    select(-mz) %>%
+    # Convert sample intensity columns to numeric numbers
+    mutate(across(everything(), ~ as.numeric(.x))) %>%
+    # Apply log10(intensity + 1) with missing/negative values set to 0
+    mutate(across(everything(), ~ log10(ifelse(is.na(.x) | .x < 0, 0, .x) + 1))) %>%
+    # Flip rows and columns so samples are rows and m/z features are columns
+    t()
+
+  # Label each matrix row with its sample ID
+  rownames(mat_features) <- names(feat_df)[-1]
+  # Measure how much each m/z feature varies across samples
+  col_vars <- apply(mat_features, 2, var, na.rm = TRUE)
+  # Drop flat (zero-variance) features so PCA scaling does not divide by zero
+  mat_clean <- mat_features[, which(col_vars > 0), drop = FALSE]
+
+  # Run PCA with mean centering and unit-variance scaling
+  pca_res <- prcomp(mat_clean, center = TRUE, scale. = TRUE)
+  # Compute the percentage of total variance captured by each principal component
+  pct_var <- round(100 * (pca_res$sdev^2) / sum(pca_res$sdev^2), 1)
+
+  # Extract PC1 and PC2 coordinates per sample and attach group metadata
+  scores_df <- as.data.frame(pca_res$x[, 1:2, drop = FALSE]) %>%
+    # Move sample row names into a regular sample_id column
+    rownames_to_column(var = "sample_id") %>%
+    # Join group labels and cohort names
+    left_join(sample_meta, by = "sample_id")
+
+  # Measure straight-line (Euclidean) distances between standardized sample profiles
+  sample_dist <- dist(scale(mat_clean), method = "euclidean")
+  # Group samples into a hierarchical tree using Ward's linkage
+  hc_res <- hclust(sample_dist, method = "ward.D2")
+
+  # Return all objects needed by later sections
+  return(list(
+    long = long_df,
+    scores = scores_df,
+    pct_var = pct_var,
+    hc = hc_res,
+    mat_clean = mat_clean,
+    meta = sample_meta
+  ))
+}
+```
+
+```{r run_cohorts}
+# Process Supplement 4 (Early OA E vs. Late OA L)
+res4 <- process_processed_matrix(
+  file.path(data_dir, "NIHMS1529725-supplement-4.csv"),
+  "Supp 4 (E vs. L)"
+)
+
+# Process Supplement 5 (Early OA E2 vs. Late OA L2 sub-phenotypes)
+res5 <- process_processed_matrix(
+  file.path(data_dir, "NIHMS1529725-supplement-5.csv"),
+  "Supp 5 (E2 vs. L2)"
+)
+```
+
+## Intensity Distribution Checks
+
+```{r distribution_plots}
+# Plot log10(intensity + 1) spread for Supplement 4 (E vs. L)
+p_dist4 <- ggplot(res4$long, aes(x = group_label, y = log10_int, fill = group_label)) +
+  # Draw boxplots with light outliers to check dynamic range and skew
+  geom_boxplot(outlier.alpha = 0.2) +
+  # Use a clean minimal theme
+  theme_minimal() +
+  # Add title and axis labels
+  labs(
+    title = "Supplement 4: Log10 Intensity Distribution by Group",
+    x = "Group (E vs. L)",
+    y = "log10(Intensity + 1)",
+    fill = "Group"
+  )
+
+# Show and save the Supplement 4 distribution plot
+print(p_dist4)
+ggsave(file.path(out_dir, "supp4_log10_intensity_distribution.png"), plot = p_dist4, width = 6, height = 4, dpi = 300)
+
+# Plot log10(intensity + 1) spread for Supplement 5 (E2 vs. L2)
+p_dist5 <- ggplot(res5$long, aes(x = group_label, y = log10_int, fill = group_label)) +
+  # Draw boxplots with light outliers
+  geom_boxplot(outlier.alpha = 0.2) +
+  # Use a clean minimal theme
+  theme_minimal() +
+  # Add title and axis labels
+  labs(
+    title = "Supplement 5: Log10 Intensity Distribution by Sub-phenotype",
+    x = "Sub-phenotype (E2 vs. L2)",
+    y = "log10(Intensity + 1)",
+    fill = "Sub-phenotype"
+  )
+
+# Show and save the Supplement 5 distribution plot
+print(p_dist5)
+ggsave(file.path(out_dir, "supp5_log10_intensity_distribution.png"), plot = p_dist5, width = 6, height = 4, dpi = 300)
+```
+
+## Unsupervised PCA With Group Ellipses
+
+```{r pca_plots_with_circles_and_cohort_notes}
+# Format one cohort's age, sex, and BMI summary from Table 1 into a short note
+get_demo_note <- function(cohort_name) {
+  # Filter demo_tbl down to the requested cohort row
+  row <- demo_tbl %>% filter(cohort == cohort_name)
+  # Return blank text if that cohort name is not found
+  if (nrow(row) == 0) return("")
+  # Combine cohort name, age, sex, and BMI into one readable line
+  paste0(row$cohort, ": age ", row$age_mean_sd, " yrs, ", row$sex_pct_male, " male, BMI ", row$bmi_mean_sd)
+}
+
+# Build the Table 1 caption for Supplement 4
+supp4_demo_caption <- paste(
+  "Cohort context (Table 1, group-level):",
+  get_demo_note("Early OA"), "|", get_demo_note("Late OA"), "| Ref:", get_demo_note("Healthy")
+)
+
+# Count samples per group in Supplement 4 so ellipses only run when every group has >= 3 samples
+grp_n4 <- count(res4$scores, group_label)$n
+
+# Build the circled PCA plot for Supplement 4
+p_pca4 <- ggplot(res4$scores, aes(x = PC1, y = PC2, colour = group_label, fill = group_label, label = sample_id)) +
+  # Draw an 80% normal ellipse around each group when sample counts allow it
+  {if (all(grp_n4 >= 3)) stat_ellipse(geom = "polygon", alpha = 0.12, level = 0.80, linewidth = 0.8)} +
+  # Plot one dot per synovial fluid sample
+  geom_point(size = 3, alpha = 0.9) +
+  # Place each sample ID just above its dot
+  geom_text(vjust = -0.8, size = 2.8, show.legend = FALSE) +
+  # Use a clean minimal theme
+  theme_minimal() +
+  # Label axes with variance explained and show Table 1 context in the caption
+  labs(
+    title = "PCA of Supplement 4 Synovial Fluid Profiles (E vs. L)",
+    subtitle = "Ellipses = 80% normal contour per group; per-donor ages are not in sample matrix",
+    caption = supp4_demo_caption,
+    x = paste0("PC1 (", res4$pct_var[1], "% variance)"),
+    y = paste0("PC2 (", res4$pct_var[2], "% variance)"),
+    colour = "Group",
+    fill = "Group"
+  )
+
+# Show and save the Supplement 4 PCA plot
+print(p_pca4)
+ggsave(file.path(out_dir, "supp4_pca_e_vs_l_circled.png"), plot = p_pca4, width = 7.2, height = 5.2, dpi = 300)
+
+# Build the Table 1 caption for Supplement 5
+supp5_demo_caption <- paste(
+  "Sub-phenotype context (Table 1, group-level):",
+  get_demo_note("Phenotype E2"), "|", get_demo_note("Phenotype L2")
+)
+
+# Count samples per sub-phenotype in Supplement 5
+grp_n5 <- count(res5$scores, group_label)$n
+
+# Build the circled PCA plot for Supplement 5
+p_pca5 <- ggplot(res5$scores, aes(x = PC1, y = PC2, colour = group_label, fill = group_label, label = sample_id)) +
+  # Draw an 80% normal ellipse around each sub-phenotype when sample counts allow it
+  {if (all(grp_n5 >= 3)) stat_ellipse(geom = "polygon", alpha = 0.12, level = 0.80, linewidth = 0.8)} +
+  # Plot one dot per synovial fluid sample
+  geom_point(size = 3, alpha = 0.9) +
+  # Place each sample ID just above its dot
+  geom_text(vjust = -0.8, size = 2.8, show.legend = FALSE) +
+  # Use a clean minimal theme
+  theme_minimal() +
+  # Label axes with variance explained and show Table 1 context in the caption
+  labs(
+    title = "PCA of Supplement 5 Synovial Fluid Profiles (E2 vs. L2)",
+    subtitle = "Ellipses = 80% normal contour per sub-phenotype; L2 is older on average than E2 in Table 1",
+    caption = supp5_demo_caption,
+    x = paste0("PC1 (", res5$pct_var[1], "% variance)"),
+    y = paste0("PC2 (", res5$pct_var[2], "% variance)"),
+    colour = "Sub-phenotype",
+    fill = "Sub-phenotype"
+  )
+
+# Show and save the Supplement 5 PCA plot
+print(p_pca5)
+ggsave(file.path(out_dir, "supp5_pca_e2_vs_l2_circled.png"), plot = p_pca5, width = 7.2, height = 5.2, dpi = 300)
+
+# Combine PC1/PC2 sample coordinates from both supplements with their cohort notes
+pca_scores_annotated <- bind_rows(
+  res4$scores %>% mutate(cohort_age_sex_bmi = supp4_demo_caption),
+  res5$scores %>% mutate(cohort_age_sex_bmi = supp5_demo_caption)
+)
+# Save the annotated PCA coordinates to CSV
+write_csv(pca_scores_annotated, file.path(out_dir, "pca_sample_scores_annotated.csv"))
+```
+
+## Hierarchical Clustering Dendrogram
+
+```{r hca_dendrogram_2d}
+# Open a high-resolution PNG file to save the Supplement 4 clustering tree
+png(file.path(out_dir, "supp4_hca_dendrogram_2d.png"), width = 2400, height = 1100, res = 220)
+# Leave extra space at the bottom and left for sample IDs and axis labels
+par(mar = c(6, 4.5, 3, 1))
+# Draw the hierarchical clustering tree into the PNG file
+plot(
+  res4$hc,
+  labels = res4$hc$labels,
+  cex = 0.75,
+  main = "Supplement 4: HCA Dendrogram (Euclidean Distance + Ward.D2)",
+  xlab = "Samples (Ordered by Hierarchical Clustering)",
+  ylab = "Cluster Merge Height",
+  sub = ""
+)
+# Finish writing and close the PNG file
+dev.off()
+
+# Set margins again and draw the same tree inside the knitted report
+par(mar = c(6, 4.5, 3, 1))
+plot(
+  res4$hc,
+  labels = res4$hc$labels,
+  cex = 0.75,
+  main = "Supplement 4: HCA Dendrogram (Euclidean Distance + Ward.D2)",
+  xlab = "Samples (Ordered by Hierarchical Clustering)",
+  ylab = "Cluster Merge Height",
+  sub = ""
+)
+```
+
+## Lipid and Pathway Enrichment Synthesis
+
+```{r lipid_pathway_summary}
+# Find all parsed supplement-6 CSV blocks inside tidy_supp6
+supp6_files <- list.files(tidy_dir, pattern = "\\.csv$", full.names = TRUE)
+# Start with an empty table so later chunks fail cleanly instead of crashing if tidy_supp6 is empty
+lipid_hits <- tibble()
+
+# Stack all supplement-6 blocks and keep lipid-related rows if files are present
+if (length(supp6_files) > 0) {
+  # Read every CSV as text first so mixed column types combine cleanly
+  supp6_all <- bind_rows(lapply(supp6_files, function(f) {
+    read_csv(f, col_types = cols(.default = col_character()))
+  }))
+
+  # Filter for lipid-, eicosanoid-, arachidonate-, or carnitine-related rows
+  lipid_hits <- supp6_all %>%
+    # Keep rows flagged as lipid-related
+    filter(tolower(lipid_related_hit) == "true") %>%
+    # Convert hit counts and p-values to numbers so sorting works numerically rather than alphabetically
+    mutate(
+      hits_sig_num = as.numeric(hits_sig),
+      fet_num = as.numeric(fet),
+      gamma_num = as.numeric(gamma)
+    ) %>%
+    # Put the smallest Fisher exact test p-values first, breaking ties by significant hits
+    arrange(fet_num, desc(hits_sig_num))
+
+  # Save the ranked lipid-related table to CSV
+  write_csv(lipid_hits, file.path(out_dir, "supp6_lipid_related_hits_ranked.csv"))
+
+  # Show the top 15 lipid-related rows
+  print(
+    lipid_hits %>%
+      select(source_sheet, comparison_block, col_0, hits_total, hits_sig, fet, gamma) %>%
+      head(15)
+  )
+}
+```
+
+```{r append_biological_and_table1_annotations}
+# Map each supplement-6 comparison block to its OA stage, biological direction, and Table 1 demographics
+block_context_tbl <- tibble::tribble(
+  ~comparison_block, ~disease_stage_context, ~biological_axis, ~cohort_age_sex_bmi_note,
+  "Downregulated in Early OA over Healthy", "Early OA (Grades I-II) vs. Healthy (Grade 0)", "Reduced in Early OA vs. Healthy", "Early OA: 55.5 +/- 16.0 yrs (52.73% M, BMI 27.8 +/- 7.0) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",
+  "Upregulated in Early OA over Healthy", "Early OA (Grades I-II) vs. Healthy (Grade 0)", "Elevated in Early OA vs. Healthy", "Early OA: 55.5 +/- 16.0 yrs (52.73% M, BMI 27.8 +/- 7.0) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",
+  "Downregulated in Late OA over Healthy", "Late OA (Grades III-IV) vs. Healthy (Grade 0)", "Reduced in Late OA vs. Healthy", "Late OA: 68.5 +/- 15.9 yrs (41.18% M, BMI 29.3 +/- 11.9) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",
+  "Upregulated in Late OA over Healthy", "Late OA (Grades III-IV) vs. Healthy (Grade 0)", "Elevated in Late OA vs. Healthy", "Late OA: 68.5 +/- 15.9 yrs (41.18% M, BMI 29.3 +/- 11.9) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",
+  "Downregulated in Late OA over Early OA", "Late OA (Grades III-IV) vs. Early OA (Grades I-II)", "Lower in Late OA than Early OA", "Late OA: 68.5 +/- 15.9 yrs (n=14) vs. Early OA: 55.5 +/- 16.0 yrs (n=55)",
+  "Upregulated in Late OA over Early OA", "Late OA (Grades III-IV) vs. Early OA (Grades I-II)", "Higher in Late OA than Early OA", "Late OA: 68.5 +/- 15.9 yrs (n=14) vs. Early OA: 55.5 +/- 16.0 yrs (n=55)",
+  "Downregulated in Early OA Phenotype E1 (Upregulated in Phenotype E2)", "Early OA Sub-phenotypes (E1 vs. E2)", "Higher in E2 (ECM/GAG degradation) vs. E1 (inflammatory)", "E1: 56.5 +/- 16.0 yrs (n=33, 54.55% M); E2: 54 +/- 16.4 yrs (n=22, 50% M)",
+  "Upregulated in Early OA Phenotype E1 (Downregulated in Phenotype E2)", "Early OA Sub-phenotypes (E1 vs. E2)", "Higher in E1 (inflammation/eicosanoids) vs. E2 (ECM)", "E1: 56.5 +/- 16.0 yrs (n=33, 54.55% M); E2: 54 +/- 16.4 yrs (n=22, 50% M)",
+  "Downregulated in Late OA Phenotype L1 (Upregulated in Phenotype L2)", "Late OA Sub-phenotypes (L1 vs. L2)", "Higher in L2 (structural/ECM catabolism) vs. L1 (inflammatory/redox)", "L1: 66 +/- 16.5 yrs (n=11, 27.27% M, BMI 31.9 +/- 12.3); L2: 78.9 +/- 12.3 yrs (n=6, 66.67% M, BMI 25.6 +/- 11.7)",
+  "Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2)", "Late OA Sub-phenotypes (L1 vs. L2)", "Higher in L1 (arachidonate/leukotriene/redox) vs. L2 (ECM)", "L1: 66 +/- 16.5 yrs (n=11, 27.27% M, BMI 31.9 +/- 12.3); L2: 78.9 +/- 12.3 yrs (n=6, 66.67% M, BMI 25.6 +/- 11.7)",
+  "Cluster 1 Pathway Enrichment", "Unsupervised HCA Cluster 1", "Co-regulated metabolite cluster (check E/L composition)", "Cohort-level Table 1 summary only; no per-sample age in supplements",
+  "Cluster 2 Enrichment", "Unsupervised HCA Cluster 2", "Co-regulated metabolite cluster (check E/L composition)", "Cohort-level Table 1 summary only; no per-sample age in supplements",
+  "Cluster 3", "Unsupervised HCA Cluster 3", "Co-regulated metabolite cluster (check E/L composition)", "Cohort-level Table 1 summary only; no per-sample age in supplements",
+  "Cluster 4", "Unsupervised HCA Cluster 4", "Co-regulated metabolite cluster (check E/L composition)", "Cohort-level Table 1 summary only; no per-sample age in supplements",
+  "Cluster 5", "Unsupervised HCA Cluster 5", "Co-regulated metabolite cluster (check E/L composition)", "Cohort-level Table 1 summary only; no per-sample age in supplements",
+  "Cluster 6", "Unsupervised HCA Cluster 6", "Co-regulated metabolite cluster (check E/L composition)", "Cohort-level Table 1 summary only; no per-sample age in supplements"
+)
+
+# Attach the stage and Table 1 annotations when lipid_hits has rows
+if (nrow(lipid_hits) > 0) {
+  # Join biological and demographic notes onto each lipid-related row
+  lipid_hits_final <- lipid_hits %>%
+    # Match rows by comparison_block
+    left_join(block_context_tbl, by = "comparison_block") %>%
+    # Rename col_0 so pathway names have a clear column header
+    rename(pathway_or_feature_name = col_0) %>%
+    # Keep the strongest enrichment hits at the top
+    arrange(fet_num, desc(hits_sig_num))
+
+  # Save the annotated lipid and pathway table to CSV
+  write_csv(lipid_hits_final, file.path(out_dir, "supp6_lipid_hits_final_annotated.csv"))
+
+  # Print the top 15 annotated rows across full width
+  print(
+    lipid_hits_final %>%
+      select(
+        source_sheet,
+        disease_stage_context,
+        cohort_age_sex_bmi_note,
+        pathway_or_feature_name,
+        hits_total,
+        hits_sig,
+        fet,
+        gamma
+      ) %>%
+      head(15),
+    width = Inf
+  )
+}
+```
+
+## Lipid Headclass Visualization Across OA Stages
+
+```{r lipid_headclass_visualization}
+# Load scales so axis transformations and color scales format cleanly
+library(scales)
+
+# Classify each lipid-related pathway into a functional lipid headclass or class group
+lipid_headclass_df <- lipid_hits_final %>%
+  # Convert significant hit counts and Fisher exact p-values to numeric values
+  mutate(
+    # Parse significant metabolite hit count as a number
+    hits_sig_num = as.numeric(hits_sig),
+    # Parse total pathway hit count as a number
+    hits_total_num = as.numeric(hits_total),
+    # Parse Fisher exact test p-value as a number
+    fet_num = as.numeric(fet),
+    # Parse gamma enrichment p-value as a number
+    gamma_num = as.numeric(gamma),
+    # Assign each row to a lipid headclass or functional lipid category using pathway text
+    lipid_headclass = case_when(
+      # Group leukotriene and prostaglandin pathways under inflammatory eicosanoids/oxylipins
+      grepl("leukotriene|prostaglandin|arachidonate|eicosanoid", pathway_or_feature_name, ignore.case = TRUE) ~ "Eicosanoids / Oxylipins",
+      # Group globoside and ganglioside pathways under glycosphingolipid headgroups
+      grepl("glycosphingolipid|globoseries|ganglioseries|sphingolipid", pathway_or_feature_name, ignore.case = TRUE) ~ "Glycosphingolipids (Headgroup Series)",
+      # Group carnitine shuttle rows under acylcarnitines for mitochondrial beta-oxidation
+      grepl("carnitine", pathway_or_feature_name, ignore.case = TRUE) ~ "Acylcarnitines (Beta-Oxidation)",
+      # Group fatty acid and PUFA pathways under fatty acids and lipid catabolism
+      grepl("fatty acid|polyunsaturated", pathway_or_feature_name, ignore.case = TRUE) ~ "Fatty Acids & PUFAs (Catabolism/Remodeling)",
+      # Catch any remaining lipid-flagged pathways under other lipid classes
+      TRUE ~ "Other Lipid Classes"
+    ),
+    # Compute -log10(FET p-value) safely so smaller p-values appear higher on the plot
+    neg_log10_fet = -log10(pmax(fet_num, 1e-12)),
+    # Factorize disease stage context in a logical progression from Early OA vs Healthy to sub-phenotypes and clusters
+    stage_factor = factor(
+      disease_stage_context,
+      levels = unique(disease_stage_context)
+    )
+  )
+
+# Summarize lipid headclass representation across each stage or comparison block
+headclass_stage_summary <- lipid_headclass_df %>%
+  # Group rows by lipid headclass and disease stage/comparison context
+  group_by(lipid_headclass, disease_stage_context, cohort_age_sex_bmi_note) %>%
+  # Calculate entry count, sum of significant hits, and best (minimum) FET p-value per group
+  summarise(
+    # Count how many pathway rows fall into this headclass and stage context
+    n_pathway_rows = n(),
+    # Sum significant metabolite hits across rows in this group
+    sum_sig_hits = sum(hits_sig_num, na.rm = TRUE),
+    # Identify the strongest (smallest) FET p-value in this group
+    best_fet = min(fet_num, na.rm = TRUE),
+    # Identify the strongest (smallest) gamma p-value in this group
+    best_gamma = min(gamma_num, na.rm = TRUE),
+    # Drop grouping structure after summarizing
+    .groups = "drop"
+  ) %>%
+  # Sort by best FET p-value ascending so strongest headclass signals appear first
+  arrange(best_fet, desc(sum_sig_hits))
+
+# Save the lipid headclass stage summary table to r_outputs
+write_csv(headclass_stage_summary, file.path(out_dir, "supp6_lipid_headclass_by_stage.csv"))
+
+# Print the headclass summary table across full width
+print(headclass_stage_summary, width = Inf)
+
+# Build a dot/bubble plot comparing lipid headclasses across OA stages and sub-phenotypes
+p_headclass <- ggplot(
+  lipid_headclass_df,
+  aes(x = stage_factor, y = lipid_headclass, size = hits_sig_num, colour = neg_log10_fet)
+) +
+  # Draw points sized by significant hits and colored by -log10(FET p-value)
+  geom_point(alpha = 0.85) +
+  # Use a clean minimal theme
+  theme_minimal() +
+  # Rotate x-axis labels so stage and sub-phenotype labels remain readable
+  theme(axis.text.x = element_text(angle = 30, hjust = 1)) +
+  # Add clear title, subtitle, and axis/legend labels
+  labs(
+    title = "PMC6646055 Lipid Headclasses Across OA Stages and Sub-Phenotypes",
+    subtitle = "Point size = significant hits; color = -log10(Fisher Exact Test p-value); cohort ages from Table 1",
+    x = "OA Stage / Sub-Phenotype Comparison",
+    y = "Lipid Headclass / Functional Class",
+    size = "Significant Hits",
+    colour = "-log10(FET)"
+  )
+
+# Display the lipid headclass plot in the knitted report
+print(p_headclass)
+# Save the lipid headclass plot as a high-resolution PNG in r_outputs
+ggsave(file.path(out_dir, "supp6_lipid_headclasses_by_stage.png"), plot = p_headclass, width = 8.5, height = 5.2, dpi = 300)
+```
+
+## Focused Lipid Headclass Dotplot (Blue-to-Red Gradient)
+
+```{r focused_lipid_headclass_bluered}
+# Load scales so axis formatting and color breaks display cleanly
+library(scales)
+
+# Define the core OA stage and sub-phenotype comparisons for a clean take-home view
+key_comparisons <- c(
+  # Compare early cartilage changes against healthy baseline
+  "Early OA (Grades I-II) vs. Healthy (Grade 0)",
+  # Compare late disease progression against early OA
+  "Late OA (Grades III-IV) vs. Early OA (Grades I-II)",
+  # Compare early OA inflammatory vs. structural/ECM sub-phenotypes
+  "Early OA Sub-phenotypes (E1 vs. E2)",
+  # Compare late OA inflammatory/redox vs. structural/ECM sub-phenotypes
+  "Late OA Sub-phenotypes (L1 vs. L2)"
+)
+
+# Define the core lipid headclasses that carry the clearest biological signal
+key_headclasses <- c(
+  # Bioactive inflammatory lipid mediators (leukotrienes and prostaglandins)
+  "Eicosanoids / Oxylipins",
+  # Membrane glycolipid headgroup series (globosides and gangliosides)
+  "Glycosphingolipids (Headgroup Series)",
+  # Mitochondrial acyl transport and fatty acid catabolism/PUFA pathways
+  "Acylcarnitines (Beta-Oxidation)",
+  # Fatty acid and polyunsaturated fatty acid remodeling pathways
+  "Fatty Acids & PUFAs (Catabolism/Remodeling)"
+)
+
+# Filter lipid_headclass_df down to the key comparisons and headclasses for a compact figure
+focused_lipid_df <- lipid_headclass_df %>%
+  # Keep only rows belonging to the four core stage or sub-phenotype contrasts
+  filter(disease_stage_context %in% key_comparisons) %>%
+  # Keep only the four focused lipid headclasses and drop catch-all noise
+  filter(lipid_headclass %in% key_headclasses) %>%
+  # Order comparisons along the x-axis from early contrast to late sub-phenotypes
+  mutate(
+    # Convert disease_stage_context to an ordered factor for clean x-axis placement
+    stage_focus = factor(disease_stage_context, levels = key_comparisons),
+    # Order lipid_headclass along the y-axis so eicosanoids sit prominently at the top
+    headclass_focus = factor(lipid_headclass, levels = rev(key_headclasses))
+  )
+
+# Save the focused subset table to r_outputs for quick reference
+write_csv(focused_lipid_df, file.path(out_dir, "supp6_focused_lipid_headclasses.csv"))
+
+# Build a compact dotplot using a blue-to-red gradient to highlight top enrichment strength
+p_focused_bluered <- ggplot(
+  focused_lipid_df,
+  aes(x = stage_focus, y = headclass_focus, size = hits_sig_num, colour = neg_log10_fet)
+) +
+  # Draw points sized by significant hits and colored by -log10(FET p-value)
+  geom_point(alpha = 0.9) +
+  # Apply a blue-to-red color fade where red marks higher -log10(FET) enrichment and blue marks lower
+  scale_colour_gradient2(
+    # Low enrichment end in cool blue
+    low = "#2166AC",
+    # Midpoint in light neutral/lavender-grey so transitions stay smooth
+    mid = "#F7F7F7",
+    # High enrichment end in strong red so standout signals pop
+    high = "#B2182B",
+    # Center the midpoint at 1.3 (-log10 of p = 0.05)
+    midpoint = 1.3,
+    # Name the color legend clearly
+    name = "-log10(FET)"
+  ) +
+  # Set a readable size range for significant metabolite hit counts
+  scale_size_continuous(range = c(2.5, 8.5), name = "Significant Hits") +
+  # Use a clean minimal theme with generous margins so titles never clip
+  theme_minimal() +
+  # Rotate x-axis labels slightly and keep plot margins comfortable
+  theme(
+    axis.text.x = element_text(angle = 25, hjust = 1),
+    plot.margin = margin(t = 12, r = 16, b = 12, l = 12)
+  ) +
+  # Add clear title, subtitle, and axis labels
+  labs(
+    title = "Key Lipid Headclasses Across OA Stages and Sub-Phenotypes",
+    subtitle = "Blue-to-red fade = -log10(FET p-value); dot size = significant hits (midpoint = 1.3, p = 0.05)",
+    x = "OA Stage / Sub-Phenotype Comparison",
+    y = "Lipid Headclass"
+  )
+
+# Display the blue-to-red focused dotplot in the knitted report
+print(p_focused_bluered)
+# Save the focused blue-to-red dotplot as a high-resolution PNG
+ggsave(
+  file.path(out_dir, "supp6_focused_lipid_headclasses_bluered.png"),
+  plot = p_focused_bluered,
+  width = 8.5,
+  height = 4.8,
+  dpi = 300
+)
+```
+
+## Lipid Headclass Focus: Early OA vs. Healthy (600 DPI)
+
+```{r first_col_early_vs_healthy_bluered}
+# Load scales so breaks and limits format cleanly
+library(scales)
+
+# Target the Early OA vs. Healthy comparison column as the baseline contrast
+target_stage <- "Early OA (Grades I-II) vs. Healthy (Grade 0)"
+
+# Define the four core lipid headclasses to display cleanly
+focus_classes <- c(
+  # Bioactive lipid mediators (leukotrienes and prostaglandins)
+  "Eicosanoids / Oxylipins",
+  # Membrane glycolipid headgroup series (globosides, gangliosides, lacto/neolacto)
+  "Glycosphingolipids (Headgroup Series)",
+  # Mitochondrial acyl transport across the inner membrane
+  "Acylcarnitines (Beta-Oxidation)",
+  # Fatty acid and polyunsaturated fatty acid remodeling/catabolism
+  "Fatty Acids & PUFAs (Catabolism/Remodeling)"
+)
+
+# Collapse multiple pathway rows per headclass into one non-overlapping point per class
+early_healthy_clean_df <- lipid_headclass_df %>%
+  # Keep rows for Early OA vs. Healthy only
+  filter(disease_stage_context == target_stage) %>%
+  # Keep only the four focused lipid headclasses
+  filter(lipid_headclass %in% focus_classes) %>%
+  # Group by lipid headclass so each headclass gets one clean summary dot
+  group_by(disease_stage_context, lipid_headclass) %>%
+  # Compute peak significant hit count, strongest -log10(FET), and pathway count
+  summarise(
+    # Take maximum significant metabolite hits in this headclass for dot size
+    top_sig_hits = max(hits_sig_num, na.rm = TRUE),
+    # Take strongest -log10(FET p-value) in this headclass for blue-to-red color
+    top_neg_log10_fet = max(neg_log10_fet, na.rm = TRUE),
+    # Record lowest FET p-value for reference in the saved CSV
+    min_fet = min(fet_num, na.rm = TRUE),
+    # Count how many pathway entries were collapsed into this headclass
+    n_pathways_collapsed = n(),
+    # Drop grouping structure after summarizing
+    .groups = "drop"
+  ) %>%
+  # Wrap the x-axis label onto two lines so it stays horizontal without crowding
+  mutate(
+    stage_label = "Early OA (Grades I-II)\nvs. Healthy (Grade 0)",
+    # Order headclasses from bottom to top so Eicosanoids / Oxylipins sits on top
+    headclass_ord = factor(lipid_headclass, levels = rev(focus_classes))
+  )
+
+# Save the non-overlapping first-column summary table to r_outputs
+write_csv(early_healthy_clean_df, file.path(out_dir, "supp6_first_col_early_vs_healthy_clean.csv"))
+
+# Build a neat single-column dotplot with horizontal x-axis text and tidy legends
+p_first_col <- ggplot(
+  early_healthy_clean_df,
+  aes(x = stage_label, y = headclass_ord, size = top_sig_hits, fill = top_neg_log10_fet)
+) +
+  # Draw filled circles with a thin dark rim so pale midpoint dots stay crisp
+  geom_point(shape = 21, colour = "grey25", stroke = 0.6, alpha = 0.95) +
+  # Apply blue-to-red gradient centered at -log10(0.05) = 1.3
+  scale_fill_gradient2(
+    low = "#2166AC",
+    mid = "#F7F7F7",
+    high = "#B2182B",
+    midpoint = 1.3,
+    limits = c(0, 3.6),
+    breaks = c(0, 1, 2, 3),
+    name = "-log10(FET)"
+  ) +
+  # Show only meaningful hit-count steps (1, 2, 4, 8) instead of 1 through 8
+  scale_size_area(
+    max_size = 11,
+    limits = c(1, 8),
+    breaks = c(1, 2, 4, 8),
+    name = "Peak Sig. Hits"
+  ) +
+  # Keep the size legend dots neutral grey instead of solid black and put legends cleanly on the right
+  guides(
+    size = guide_legend(
+      order = 1,
+      override.aes = list(fill = "grey75", colour = "grey25")
+    ),
+    fill = guide_colorbar(
+      order = 2,
+      barheight = unit(2.6, "cm"),
+      barwidth = unit(0.45, "cm"),
+      frame.colour = "grey35",
+      ticks.colour = "grey35"
+    )
+  ) +
+  # Use minimal theme, remove horizontal gridlines, and add a clean border box
+  theme_minimal() +
+  theme(
+    # Remove horizontal gridlines running across the plot
+    panel.grid.major.y = element_blank(),
+    panel.grid.minor.y = element_blank(),
+    # Keep a subtle vertical guide line for the single comparison column
+    panel.grid.major.x = element_line(colour = "grey88", linewidth = 0.4),
+    panel.grid.minor.x = element_blank(),
+    # Add a clean rectangular border box around the plotting panel
+    panel.border = element_rect(colour = "grey35", fill = NA, linewidth = 0.8),
+    # Keep the x-axis label completely horizontal and centered
+    axis.text.x = element_text(angle = 0, hjust = 0.5, vjust = 1, size = 9.5),
+    axis.text.y = element_text(size = 10),
+    # Align title and subtitle to the whole plot so they never collide with the right legend
+    plot.title.position = "plot",
+    plot.title = element_text(size = 12, face = "bold", margin = margin(b = 4)),
+    plot.subtitle = element_text(size = 9, colour = "grey30", margin = margin(b = 10)),
+    # Center the right-hand legend stack vertically beside the panel
+    legend.position = "right",
+    legend.justification = "center",
+    legend.box = "vertical",
+    legend.spacing.y = unit(0.4, "cm"),
+    legend.title = element_text(size = 9.5, face = "bold"),
+    legend.text = element_text(size = 8.5),
+    plot.margin = margin(t = 12, r = 14, b = 12, l = 12)
+  ) +
+  # Add clear title, subtitle, and axis labels
+  labs(
+    title = "Early OA vs. Healthy: Lipid Headclasses",
+    subtitle = "One summary dot per headclass (peak -log10[FET] and peak significant hits)",
+    x = "Baseline Contrast",
+    y = "Lipid Headclass"
+  )
+
+# Display the plot inside the knitted report
+print(p_first_col)
+# Save at 600 DPI into r_outputs
+ggsave(
+  file.path(out_dir, "supp6_first_col_early_vs_healthy_bluered_600dpi.png"),
+  plot = p_first_col,
+  width = 7.4,
+  height = 4.6,
+  dpi = 600
+)
+```

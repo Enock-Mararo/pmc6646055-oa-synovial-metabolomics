@@ -1,0 +1,26 @@
+source_sheet,comparison_block,m_z,vip,m_z_1,vip_1,mass,identity,adduct,mass_difference,lipid_related_hit
+Supp Table 1,Healthy vs. Early OA,232.0854568,3.5448,232.0854568,2.9514,256.1637246,N1-acetylspermidine,M+HCOONa[1+],0.000585821430036049,False
+Supp Table 1,Healthy vs. Early OA,307.1602917,3.3228,307.1602917,2.9005,187.1065903,PYRIDOXAMINE,M+H2O+H[1+],0.00116380657001969,False
+Supp Table 1,Healthy vs. Early OA,256.1637246,3.1937,216.1693789,2.8585,276.1118401,QUEUINE,M+H[1+],0.00272432362999098,False
+Supp Table 1,Healthy vs. Early OA,216.1693789,3.189,182.9836508,2.6665,194.096756,5-methoxytryptophol,M(S34)+H[1+],0.000949133470015795,False
+Supp Table 1,Healthy vs. Early OA,271.1580641,3.1349,417.167426,2.647,194.096756,thryonamine,M-H4O2+H[1+],0.000400802329977523,False
+Supp Table 1,Healthy vs. Early OA,417.167426,3.0848,256.1637246,2.6307,194.096756,THIAMINE,M-C3H4O2+H[1+],0.00172734537002839,False
+Supp Table 1,Healthy vs. Early OA,187.1065903,3.0336,271.1580641,2.6305,231.0824602,N-acetyl-serotonin sulfate,M-HCOONa+H[1+],0.000241472929985775,False
+Supp Table 1,Healthy vs. Early OA,276.1118401,2.9818,187.1065903,2.4749,262.1325652,alpha-carboxyethylhydroxychroman,M-NH3+H[1+],2.0461370013436e-05,False
+Supp Table 1,Healthy vs. Early OA,321.1391551,2.8221,276.1118401,2.4354,,,,,False
+Supp Table 1,Healthy vs. Early OA,182.9836508,2.8072,194.096756,2.3118,,,,,False
+Supp Table 1,Healthy vs. Early OA,194.096756,2.7965,321.1391551,2.2922,,,,,False
+Supp Table 1,Healthy vs. Early OA,284.1680123,2.7865,284.1680123,2.2636,,,,,False
+Supp Table 1,Healthy vs. Early OA,306.1583896,2.7834,306.1583896,2.2611,,,,,False
+Supp Table 1,Healthy vs. Early OA,231.0824602,2.7797,231.0824602,2.2591,,,,,False
+Supp Table 1,Healthy vs. Early OA,572.3191986,2.7089,182.9836316,2.2488,,,,,False
+Supp Table 1,Healthy vs. Early OA,262.1325652,2.7039,320.137411,2.2222,,,,,False
+Supp Table 1,Healthy vs. Early OA,638.3007311,2.6809,572.3191986,2.2011,,,,,False
+Supp Table 1,Healthy vs. Early OA,193.0936654,2.6649,262.1325652,2.1953,,,,,False
+Supp Table 1,Healthy vs. Early OA,351.1862787,2.645,638.3007311,2.1859,,,,,False
+Supp Table 1,Healthy vs. Early OA,284.2049108,2.5976,423.1612832,2.1846,,,,,False
+Supp Table 1,Healthy vs. Early OA,272.1606009,2.5912,193.0936654,2.1813,,,,,False
+Supp Table 1,Healthy vs. Early OA,282.1889845,2.5847,392.2589222,2.1735,,,,,False
+Supp Table 1,Healthy vs. Early OA,182.9836316,2.5824,351.1862787,2.1727,,,,,False
+Supp Table 1,Healthy vs. Early OA,239.1473533,2.577,284.2049108,2.1416,,,,,False
+Supp Table 1,Healthy vs. Early OA,423.1612832,2.5669,272.1606009,2.1103,,,,,False

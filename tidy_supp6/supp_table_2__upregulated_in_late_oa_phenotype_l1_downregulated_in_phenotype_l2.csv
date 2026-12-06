@@ -1,0 +1,63 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,lipid_related_hit
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Porphyrin metabolism,43,15,9,0.00033453,4.1633e-05,0.00013083,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Alanine and Aspartate Metabolism,30,17,7,0.02257,0.0055176,0.00014903,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Vitamin B9 (folate) metabolism,33,11,5,0.055493,0.011948,0.00018086,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Vitamin B3 (nicotinate and nicotinamide) metabolism,28,12,5,0.074438,0.01819,0.00020224,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Urea cycle/amino group metabolism,85,39,10,0.083015,0.037904,0.00021275,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Glutamate metabolism,15,10,4,0.15471,0.040553,0.0003258,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Leukotriene metabolism,92,16,5,0.1762,0.062681,0.00037052,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Arginine and Proline Metabolism,45,28,7,0.18841,0.087473,0.00039868,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Methionine and cysteine metabolism,94,30,7,0.23608,0.11825,0.00053156,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Histidine metabolism,33,15,4,0.35404,0.15057,0.001096,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Glutathione Metabolism,19,10,3,0.42083,0.15745,0.0016661,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Nitrogen metabolism,6,4,2,0.45482,0.098387,0.0020684,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Beta-Alanine metabolism,20,11,3,0.47169,0.19516,0.0023048,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Butanoate metabolism,34,19,4,0.51284,0.27673,0.003009,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Lysine metabolism,52,19,4,0.51284,0.27673,0.003009,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Aspartate and asparagine metabolism,114,62,10,0.51587,0.379,0.0030692,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),"Valine, leucine and isoleucine degradation",65,20,4,0.54942,0.31088,0.0038276,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Phosphatidylinositol phosphate metabolism,59,21,4,0.58436,0.34542,0.0048344,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Aminosugars metabolism,69,21,4,0.58436,0.34542,0.0048344,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),"Glycine, serine, alanine and threonine metabolism",88,36,6,0.58703,0.40194,0.0049222,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Hexose phosphorylation,20,16,3,0.68175,0.40025,0.0094927,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Squalene and cholesterol biosynthesis,55,10,2,0.78174,0.42501,0.020059,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Purine metabolism,80,38,5,0.80648,0.64524,0.024465,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Biopterin metabolism,22,11,2,0.81275,0.47608,0.025759,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Arachidonic acid metabolism,95,22,3,0.83901,0.62326,0.032157,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Vitamin E metabolism,54,12,2,0.83938,0.52434,0.032261,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Pyrimidine metabolism,70,32,4,0.85144,0.68692,0.035863,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Tyrosine metabolism,160,59,7,0.86238,0.7566,0.039574,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Xenobiotics metabolism,110,34,4,0.87948,0.73385,0.046425,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Selenoamino acid metabolism,35,14,2,0.88188,0.6116,0.047506,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),C21-steroid hormone biosynthesis and metabolism,112,44,4,0.96069,0.89295,0.11902,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Bile acid biosynthesis,82,27,2,0.98427,0.91486,0.18683,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Galactose metabolism,41,29,2,0.9885,0.93399,0.21004,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Drug metabolism - cytochrome P450,53,34,2,0.99476,0.96564,0.26682,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Tryptophan metabolism,94,39,2,0.99762,0.98248,0.32086,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Hyaluronan Metabolism,8,2,1,1,0.26327,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),N-Glycan biosynthesis,48,11,1,1,0.8154,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Glycolysis and Gluconeogenesis,49,25,1,1,0.9792,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Pyruvate Metabolism,20,8,1,1,0.7067,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Sialic acid metabolism,107,21,1,1,0.96104,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Chondroitin sulfate degradation,37,6,1,1,0.60101,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Putative anti-Inflammatory metabolites formation from EPA,27,2,1,1,0.26327,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Carnitine shuttle,72,9,1,1,0.7486,1,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Parathio degradation,6,3,1,1,0.36782,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Vitamin H (biotin) metabolism,5,4,1,1,0.45763,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Androgen and estrogen biosynthesis and metabolism,95,24,1,1,0.97566,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Lipoate metabolism,8,2,1,1,0.26327,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Glyoxylate and Dicarboxylate Metabolism,12,6,1,1,0.60101,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Fatty Acid Metabolism,63,4,1,1,0.45763,1,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Saturated fatty acids beta-oxidation,36,4,1,1,0.45763,1,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Ascorbate (Vitamin C) and Aldarate Metabolism,29,9,1,1,0.7486,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Heparan sulfate degradation,34,6,1,1,0.60101,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),TCA cycle,31,11,1,1,0.8154,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Proteoglycan biosynthesis,27,2,1,1,0.26327,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Glycerophospholipid metabolism,156,25,1,1,0.9792,1,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Prostaglandin formation from arachidonate,78,20,1,1,0.95444,1,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Vitamin B6 (pyridoxine) metabolism,11,4,1,1,0.45763,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Pentose and Glucuronate Interconversions,15,12,1,1,0.84186,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Drug metabolism - other enzymes,31,12,1,1,0.84186,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Prostaglandin formation from dihomo gama-linoleic acid,11,2,1,1,0.26327,1,True
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Starch and Sucrose Metabolism,33,11,1,1,0.8154,1,False
+Supp Table 2,Upregulated in Late OA Phenotype L1 (Downregulated in Phenotype L2),Pentose phosphate pathway,37,27,1,1,0.98482,1,False

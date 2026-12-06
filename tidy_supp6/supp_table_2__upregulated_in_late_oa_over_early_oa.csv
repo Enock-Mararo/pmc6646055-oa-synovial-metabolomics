@@ -1,0 +1,66 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 2,Upregulated in Late OA over Early OA,Leukotriene metabolism,92,16,7,0.023556,0.0057075,0.00028173,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Porphyrin metabolism,43,15,6,0.062448,0.01737,0.00034847,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin E metabolism,54,12,5,0.093674,0.024804,0.00041366,,False
+Supp Table 2,Upregulated in Late OA over Early OA,C21-steroid hormone biosynthesis and metabolism,112,44,10,0.20972,0.1184,0.00078819,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin B5 - CoA biosynthesis from pantothenate,12,6,3,0.22684,0.048985,0.00086782,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Urea cycle/amino group metabolism,85,39,9,0.22691,0.12532,0.00086816,,False
+Supp Table 2,Upregulated in Late OA over Early OA,CoA Catabolism,7,2,2,0.28027,0.02316,0.0011742,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Prostaglandin formation from dihomo gama-linoleic acid,11,2,2,0.28027,0.02316,0.0011742,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Androgen and estrogen biosynthesis and metabolism,95,24,6,0.2928,0.14546,0.0012611,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Prostaglandin formation from arachidonate,78,20,5,0.35947,0.17719,0.0018502,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Alkaloid biosynthesis II,10,4,2,0.4824,0.1126,0.0038224,,False
+Supp Table 2,Upregulated in Late OA over Early OA,N-Glycan Degradation,16,5,2,0.56119,0.1693,0.0061888,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin B3 (nicotinate and nicotinamide) metabolism,28,12,3,0.56399,0.27272,0.0062975,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Arginine and Proline Metabolism,45,28,5,0.63478,0.42916,0.009868,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Tryptophan metabolism,94,39,6,0.73009,0.56285,0.018693,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Glycerophospholipid metabolism,156,25,4,0.75684,0.54579,0.022585,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Lysine metabolism,52,19,3,0.80952,0.57348,0.033394,,False
+Supp Table 2,Upregulated in Late OA over Early OA,"Glycine, serine, alanine and threonine metabolism",88,36,5,0.82167,0.66584,0.036705,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin B9 (folate) metabolism,33,11,2,0.83777,0.51901,0.04174,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Sialic acid metabolism,107,21,3,0.85253,0.64494,0.047137,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Histidine metabolism,33,15,2,0.91677,0.69377,0.085201,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Galactose metabolism,41,29,3,0.94999,0.84531,0.12483,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Methionine and cysteine metabolism,94,30,3,0.95654,0.86182,0.13631,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Butanoate metabolism,34,19,2,0.95744,0.813,0.13803,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Tyrosine metabolism,160,59,6,0.96091,0.91137,0.14506,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Pyrimidine metabolism,70,32,3,0.96728,0.89029,0.15991,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Aminosugars metabolism,69,21,2,0.9696,0.85558,0.16608,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Drug metabolism - cytochrome P450,53,34,3,0.97546,0.91343,0.18409,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Xenobiotics metabolism,110,34,2,0.99666,0.97637,0.3441,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Aspartate and asparagine metabolism,114,62,4,0.99788,0.99158,0.37699,,False
+Supp Table 2,Upregulated in Late OA over Early OA,N-Glycan biosynthesis,48,11,1,1,0.84009,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Glycolysis and Gluconeogenesis,49,25,1,1,0.98504,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Glycosphingolipid biosynthesis - ganglioseries,62,7,1,1,0.68768,1,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Pyruvate Metabolism,20,8,1,1,0.73573,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Chondroitin sulfate degradation,37,6,1,1,0.63097,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Hexose phosphorylation,20,16,1,1,0.93106,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Squalene and cholesterol biosynthesis,55,10,1,1,0.81091,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Keratan sulfate degradation,68,4,1,1,0.4851,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Carnitine shuttle,72,9,1,1,0.77643,1,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.4851,1,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Propanoate metabolism,31,11,1,1,0.84009,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin H (biotin) metabolism,5,4,1,1,0.4851,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Biopterin metabolism,22,11,1,1,0.84009,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,De novo fatty acid biosynthesis,106,5,1,1,0.56405,1,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin A (retinol) metabolism,67,13,1,1,0.88572,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,"Valine, leucine and isoleucine degradation",65,20,1,1,0.96497,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Fructose and mannose metabolism,33,21,1,1,0.97043,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Heparan sulfate degradation,34,6,1,1,0.63097,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Polyunsaturated fatty acid biosynthesis,21,1,1,1,0.15265,1,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Purine metabolism,80,38,1,1,0.9984,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Alanine and Aspartate Metabolism,30,17,1,1,0.94178,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Glutathione Metabolism,19,10,1,1,0.81091,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Arachidonic acid metabolism,95,22,1,1,0.97506,1,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Glycosphingolipid metabolism,67,16,1,1,0.93106,1,,True
+Supp Table 2,Upregulated in Late OA over Early OA,Glutamate metabolism,15,10,1,1,0.81091,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Phosphatidylinositol phosphate metabolism,59,21,1,1,0.97043,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin B6 (pyridoxine) metabolism,11,4,1,1,0.4851,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Pentose and Glucuronate Interconversions,15,12,1,1,0.86481,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Vitamin B12 (cyanocobalamin) metabolism,9,1,1,1,0.15265,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Ubiquinone Biosynthesis,10,2,1,1,0.28215,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Drug metabolism - other enzymes,31,12,1,1,0.86481,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Beta-Alanine metabolism,20,11,1,1,0.84009,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Starch and Sucrose Metabolism,33,11,1,1,0.84009,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Pentose phosphate pathway,37,27,1,1,0.98937,1,,False
+Supp Table 2,Upregulated in Late OA over Early OA,Selenoamino acid metabolism,35,14,1,1,0.90342,1,,False

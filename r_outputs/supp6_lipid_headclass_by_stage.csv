@@ -1,0 +1,53 @@
+lipid_headclass,disease_stage_context,cohort_age_sex_bmi_note,n_pathway_rows,sum_sig_hits,best_fet,best_gamma
+Eicosanoids / Oxylipins,Early OA (Grades I-II) vs. Healthy (Grade 0),"Early OA: 55.5 +/- 16.0 yrs (52.73% M, BMI 27.8 +/- 7.0) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",3,17,3.6298e-4,1.5807e-4
+Eicosanoids / Oxylipins,Late OA (Grades III-IV) vs. Early OA (Grades I-II),Late OA: 68.5 +/- 15.9 yrs (n=14) vs. Early OA: 55.5 +/- 16.0 yrs (n=55),4,16,0.0057075,2.8173e-4
+Glycosphingolipids (Headgroup Series),Early OA Sub-phenotypes (E1 vs. E2),"E1: 56.5 +/- 16.0 yrs (n=33, 54.55% M); E2: 54 +/- 16.4 yrs (n=22, 50% M)",8,16,0.021457,5.8063e-4
+Eicosanoids / Oxylipins,Late OA Sub-phenotypes (L1 vs. L2),"L1: 66 +/- 16.5 yrs (n=11, 27.27% M, BMI 31.9 +/- 12.3); L2: 78.9 +/- 12.3 yrs (n=6, 66.67% M, BMI 25.6 +/- 11.7)",3,7,0.062681,3.7052e-4
+Glycosphingolipids (Headgroup Series),Late OA Sub-phenotypes (L1 vs. L2),"L1: 66 +/- 16.5 yrs (n=11, 27.27% M, BMI 31.9 +/- 12.3); L2: 78.9 +/- 12.3 yrs (n=6, 66.67% M, BMI 25.6 +/- 11.7)",3,3,0.08574,1
+Fatty Acids & PUFAs (Catabolism/Remodeling),Early OA Sub-phenotypes (E1 vs. E2),"E1: 56.5 +/- 16.0 yrs (n=33, 54.55% M); E2: 54 +/- 16.4 yrs (n=22, 50% M)",4,4,0.12841,1
+Fatty Acids & PUFAs (Catabolism/Remodeling),Late OA (Grades III-IV) vs. Early OA (Grades I-II),Late OA: 68.5 +/- 15.9 yrs (n=14) vs. Early OA: 55.5 +/- 16.0 yrs (n=55),2,2,0.15265,1
+Fatty Acids & PUFAs (Catabolism/Remodeling),Unsupervised HCA Cluster 5,Cohort-level Table 1 summary only; no per-sample age in supplements,6,9,0.15682,0.0033608
+Acylcarnitines (Beta-Oxidation),Unsupervised HCA Cluster 1,Cohort-level Table 1 summary only; no per-sample age in supplements,1,2,0.16108,0.0057446
+Fatty Acids & PUFAs (Catabolism/Remodeling),Late OA (Grades III-IV) vs. Healthy (Grade 0),"Late OA: 68.5 +/- 15.9 yrs (41.18% M, BMI 29.3 +/- 11.9) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",5,5,0.18121,1
+Eicosanoids / Oxylipins,Unsupervised HCA Cluster 2,Cohort-level Table 1 summary only; no per-sample age in supplements,3,8,0.1961,0.0017749
+Acylcarnitines (Beta-Oxidation),Unsupervised HCA Cluster 2,Cohort-level Table 1 summary only; no per-sample age in supplements,1,3,0.21296,0.0028888
+Glycosphingolipids (Headgroup Series),Early OA (Grades I-II) vs. Healthy (Grade 0),"Early OA: 55.5 +/- 16.0 yrs (52.73% M, BMI 27.8 +/- 7.0) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",5,5,0.24541,1
+Eicosanoids / Oxylipins,Unsupervised HCA Cluster 3,Cohort-level Table 1 summary only; no per-sample age in supplements,3,6,0.25315,0.0048918
+Eicosanoids / Oxylipins,Early OA Sub-phenotypes (E1 vs. E2),"E1: 56.5 +/- 16.0 yrs (n=33, 54.55% M); E2: 54 +/- 16.4 yrs (n=22, 50% M)",3,4,0.28765,0.0078615
+Fatty Acids & PUFAs (Catabolism/Remodeling),Unsupervised HCA Cluster 1,Cohort-level Table 1 summary only; no per-sample age in supplements,2,2,0.28765,1
+Other Lipid Classes,Early OA (Grades I-II) vs. Healthy (Grade 0),"Early OA: 55.5 +/- 16.0 yrs (52.73% M, BMI 27.8 +/- 7.0) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",3,8,0.29614,0.0085143
+Glycosphingolipids (Headgroup Series),Late OA (Grades III-IV) vs. Early OA (Grades I-II),Late OA: 68.5 +/- 15.9 yrs (n=14) vs. Early OA: 55.5 +/- 16.0 yrs (n=55),4,4,0.30302,1
+Glycosphingolipids (Headgroup Series),Unsupervised HCA Cluster 2,Cohort-level Table 1 summary only; no per-sample age in supplements,5,6,0.33014,0.10886
+Other Lipid Classes,Unsupervised HCA Cluster 5,Cohort-level Table 1 summary only; no per-sample age in supplements,2,10,0.33391,0.0037789
+Glycosphingolipids (Headgroup Series),Unsupervised HCA Cluster 6,Cohort-level Table 1 summary only; no per-sample age in supplements,3,6,0.35337,0.014048
+Fatty Acids & PUFAs (Catabolism/Remodeling),Unsupervised HCA Cluster 3,Cohort-level Table 1 summary only; no per-sample age in supplements,1,1,0.35479,1
+Acylcarnitines (Beta-Oxidation),Late OA (Grades III-IV) vs. Healthy (Grade 0),"Late OA: 68.5 +/- 15.9 yrs (41.18% M, BMI 29.3 +/- 11.9) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",2,2,0.36309,1
+Other Lipid Classes,Unsupervised HCA Cluster 6,Cohort-level Table 1 summary only; no per-sample age in supplements,2,6,0.38538,0.0056794
+Glycosphingolipids (Headgroup Series),Unsupervised HCA Cluster 4,Cohort-level Table 1 summary only; no per-sample age in supplements,3,3,0.39958,1
+Fatty Acids & PUFAs (Catabolism/Remodeling),Unsupervised HCA Cluster 4,Cohort-level Table 1 summary only; no per-sample age in supplements,2,2,0.39958,1
+Glycosphingolipids (Headgroup Series),Unsupervised HCA Cluster 5,Cohort-level Table 1 summary only; no per-sample age in supplements,5,11,0.41521,0.016325
+Eicosanoids / Oxylipins,Late OA (Grades III-IV) vs. Healthy (Grade 0),"Late OA: 68.5 +/- 15.9 yrs (41.18% M, BMI 29.3 +/- 11.9) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",1,2,0.42025,0.017103
+Fatty Acids & PUFAs (Catabolism/Remodeling),Early OA (Grades I-II) vs. Healthy (Grade 0),"Early OA: 55.5 +/- 16.0 yrs (52.73% M, BMI 27.8 +/- 7.0) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",2,2,0.43098,1
+Other Lipid Classes,Late OA (Grades III-IV) vs. Early OA (Grades I-II),Late OA: 68.5 +/- 15.9 yrs (n=14) vs. Early OA: 55.5 +/- 16.0 yrs (n=55),3,6,0.43275,0.022585
+Other Lipid Classes,Late OA Sub-phenotypes (L1 vs. L2),"L1: 66 +/- 16.5 yrs (n=11, 27.27% M, BMI 31.9 +/- 12.3); L2: 78.9 +/- 12.3 yrs (n=6, 66.67% M, BMI 25.6 +/- 11.7)",3,5,0.43275,0.032157
+Glycosphingolipids (Headgroup Series),Unsupervised HCA Cluster 3,Cohort-level Table 1 summary only; no per-sample age in supplements,3,4,0.44273,0.066304
+Fatty Acids & PUFAs (Catabolism/Remodeling),Late OA Sub-phenotypes (L1 vs. L2),"L1: 66 +/- 16.5 yrs (n=11, 27.27% M, BMI 31.9 +/- 12.3); L2: 78.9 +/- 12.3 yrs (n=6, 66.67% M, BMI 25.6 +/- 11.7)",2,2,0.45763,1
+Eicosanoids / Oxylipins,Unsupervised HCA Cluster 4,Cohort-level Table 1 summary only; no per-sample age in supplements,2,3,0.47281,0.021782
+Other Lipid Classes,Unsupervised HCA Cluster 3,Cohort-level Table 1 summary only; no per-sample age in supplements,2,4,0.52478,0.023062
+Other Lipid Classes,Late OA (Grades III-IV) vs. Healthy (Grade 0),"Late OA: 68.5 +/- 15.9 yrs (41.18% M, BMI 29.3 +/- 11.9) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",2,3,0.53976,0.028614
+Fatty Acids & PUFAs (Catabolism/Remodeling),Unsupervised HCA Cluster 2,Cohort-level Table 1 summary only; no per-sample age in supplements,2,2,0.55188,1
+Glycosphingolipids (Headgroup Series),Late OA (Grades III-IV) vs. Healthy (Grade 0),"Late OA: 68.5 +/- 15.9 yrs (41.18% M, BMI 29.3 +/- 11.9) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",1,1,0.69428,1
+Other Lipid Classes,Early OA Sub-phenotypes (E1 vs. E2),"E1: 56.5 +/- 16.0 yrs (n=33, 54.55% M); E2: 54 +/- 16.4 yrs (n=22, 50% M)",2,5,0.70762,0.057727
+Acylcarnitines (Beta-Oxidation),Early OA (Grades I-II) vs. Healthy (Grade 0),"Early OA: 55.5 +/- 16.0 yrs (52.73% M, BMI 27.8 +/- 7.0) vs. Healthy: 35 +/- 12.7 yrs (57.14% M, BMI 24.2 +/- 6.7)",1,1,0.71986000000000006,1
+Acylcarnitines (Beta-Oxidation),Unsupervised HCA Cluster 3,Cohort-level Table 1 summary only; no per-sample age in supplements,1,1,0.73309,1
+Other Lipid Classes,Unsupervised HCA Cluster 2,Cohort-level Table 1 summary only; no per-sample age in supplements,2,5,0.7346,0.054259
+Glycosphingolipids (Headgroup Series),Unsupervised HCA Cluster 1,Cohort-level Table 1 summary only; no per-sample age in supplements,1,1,0.74576,1
+Acylcarnitines (Beta-Oxidation),Late OA Sub-phenotypes (L1 vs. L2),"L1: 66 +/- 16.5 yrs (n=11, 27.27% M, BMI 31.9 +/- 12.3); L2: 78.9 +/- 12.3 yrs (n=6, 66.67% M, BMI 25.6 +/- 11.7)",1,1,0.7486,1
+Acylcarnitines (Beta-Oxidation),Late OA (Grades III-IV) vs. Early OA (Grades I-II),Late OA: 68.5 +/- 15.9 yrs (n=14) vs. Early OA: 55.5 +/- 16.0 yrs (n=55),1,1,0.77643,1
+Other Lipid Classes,Unsupervised HCA Cluster 1,Cohort-level Table 1 summary only; no per-sample age in supplements,1,1,0.82044,1
+Acylcarnitines (Beta-Oxidation),Early OA Sub-phenotypes (E1 vs. E2),"E1: 56.5 +/- 16.0 yrs (n=33, 54.55% M); E2: 54 +/- 16.4 yrs (n=22, 50% M)",1,1,0.84233,1
+Acylcarnitines (Beta-Oxidation),Unsupervised HCA Cluster 6,Cohort-level Table 1 summary only; no per-sample age in supplements,1,1,0.87279,1
+Acylcarnitines (Beta-Oxidation),Unsupervised HCA Cluster 5,Cohort-level Table 1 summary only; no per-sample age in supplements,1,2,0.91375,0.20537
+Other Lipid Classes,Unsupervised HCA Cluster 4,Cohort-level Table 1 summary only; no per-sample age in supplements,1,1,0.92448,1
+Eicosanoids / Oxylipins,Unsupervised HCA Cluster 6,Cohort-level Table 1 summary only; no per-sample age in supplements,1,1,0.94963,1
+Eicosanoids / Oxylipins,Unsupervised HCA Cluster 5,Cohort-level Table 1 summary only; no per-sample age in supplements,2,4,0.98302,0.34056

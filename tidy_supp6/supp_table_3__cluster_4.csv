@@ -1,0 +1,48 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 3,Cluster 4,Keratan sulfate degradation,68,4,2,0.39554,0.072078,0.0017027,,False
+Supp Table 3,Cluster 4,N-Glycan Degradation,16,5,2,0.46728,0.11095,0.0025466,,False
+Supp Table 3,Cluster 4,Fructose and mannose metabolism,33,13,2,0.80753,0.47281,0.021782,,False
+Supp Table 3,Cluster 4,Leukotriene metabolism,92,13,2,0.80753,0.47281,0.021782,,True
+Supp Table 3,Cluster 4,Purine metabolism,80,27,3,0.85008,0.6465,0.030289,,False
+Supp Table 3,Cluster 4,Androgen and estrogen biosynthesis and metabolism,95,15,2,0.85109,0.55226,0.030539,,False
+Supp Table 3,Cluster 4,Butanoate metabolism,34,15,2,0.85109,0.55226,0.030539,,False
+Supp Table 3,Cluster 4,C21-steroid hormone biosynthesis and metabolism,112,29,3,0.87759,0.69584,0.038175,,False
+Supp Table 3,Cluster 4,Drug metabolism - cytochrome P450,53,24,2,0.95354,0.80438,0.084608,,False
+Supp Table 3,Cluster 4,Methionine and cysteine metabolism,94,24,2,0.95354,0.80438,0.084608,,False
+Supp Table 3,Cluster 4,Tryptophan metabolism,94,31,2,0.98145,0.9045,0.13514,,False
+Supp Table 3,Cluster 4,Tyrosine metabolism,160,47,3,0.98292,0.93767,0.13978,,False
+Supp Table 3,Cluster 4,Urea cycle/amino group metabolism,85,35,2,0.98907,0.9379,0.16481,,False
+Supp Table 3,Cluster 4,Aspartate and asparagine metabolism,114,56,2,0.99936,0.99456,0.31315,,False
+Supp Table 3,Cluster 4,N-Glycan biosynthesis,48,6,1,1,0.53532,1,,False
+Supp Table 3,Cluster 4,Glycolysis and Gluconeogenesis,49,16,1,1,0.87256,1,,False
+Supp Table 3,Cluster 4,Glycosphingolipid biosynthesis - ganglioseries,62,6,1,1,0.53532,1,,True
+Supp Table 3,Cluster 4,Pyruvate Metabolism,20,7,1,1,0.59133,1,,False
+Supp Table 3,Cluster 4,Sialic acid metabolism,107,17,1,1,0.88815,1,,False
+Supp Table 3,Cluster 4,Chondroitin sulfate degradation,37,5,1,1,0.47174,1,,False
+Supp Table 3,Cluster 4,Hexose phosphorylation,20,9,1,1,0.6841,1,,False
+Supp Table 3,Cluster 4,Galactose metabolism,41,25,1,1,0.96093,1,,False
+Supp Table 3,Cluster 4,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.39958,1,,True
+Supp Table 3,Cluster 4,Histidine metabolism,33,11,1,1,0.75602,1,,False
+Supp Table 3,Cluster 4,Vitamin H (biotin) metabolism,5,3,1,1,0.3177,1,,False
+Supp Table 3,Cluster 4,Vitamin E metabolism,54,8,1,1,0.64066,1,,False
+Supp Table 3,Cluster 4,"Glycine, serine, alanine and threonine metabolism",88,33,1,1,0.98654,1,,False
+Supp Table 3,Cluster 4,Caffeine metabolism,11,6,1,1,0.53532,1,,False
+Supp Table 3,Cluster 4,Vitamin B9 (folate) metabolism,33,6,1,1,0.53532,1,,False
+Supp Table 3,Cluster 4,"Valine, leucine and isoleucine degradation",65,17,1,1,0.88815,1,,False
+Supp Table 3,Cluster 4,Fatty Acid Metabolism,63,4,1,1,0.39958,1,,True
+Supp Table 3,Cluster 4,Xenobiotics metabolism,110,25,1,1,0.96093,1,,False
+Supp Table 3,Cluster 4,Saturated fatty acids beta-oxidation,36,4,1,1,0.39958,1,,True
+Supp Table 3,Cluster 4,Ascorbate (Vitamin C) and Aldarate Metabolism,29,8,1,1,0.64066,1,,False
+Supp Table 3,Cluster 4,Heparan sulfate degradation,34,5,1,1,0.47174,1,,False
+Supp Table 3,Cluster 4,Glycosphingolipid metabolism,67,16,1,1,0.87256,1,,True
+Supp Table 3,Cluster 4,Arginine and Proline Metabolism,45,27,1,1,0.97003,1,,False
+Supp Table 3,Cluster 4,Vitamin K metabolism,3,2,1,1,0.22482,1,,False
+Supp Table 3,Cluster 4,Glycerophospholipid metabolism,156,20,1,1,0.92448,1,,True
+Supp Table 3,Cluster 4,Phosphatidylinositol phosphate metabolism,59,12,1,1,0.78565,1,,False
+Supp Table 3,Cluster 4,Prostaglandin formation from arachidonate,78,20,1,1,0.92448,1,,True
+Supp Table 3,Cluster 4,Vitamin B6 (pyridoxine) metabolism,11,4,1,1,0.39958,1,,False
+Supp Table 3,Cluster 4,Pentose and Glucuronate Interconversions,15,7,1,1,0.59133,1,,False
+Supp Table 3,Cluster 4,Starch and Sucrose Metabolism,33,9,1,1,0.6841,1,,False
+Supp Table 3,Cluster 4,Pentose phosphate pathway,37,17,1,1,0.88815,1,,False
+Supp Table 3,Cluster 4,Lysine metabolism,52,17,1,1,0.88815,1,,False
+Supp Table 3,Cluster 4,Selenoamino acid metabolism,35,9,1,1,0.6841,1,,False

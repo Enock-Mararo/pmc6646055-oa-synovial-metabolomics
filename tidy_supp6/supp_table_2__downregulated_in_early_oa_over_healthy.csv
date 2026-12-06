@@ -1,0 +1,63 @@
+source_sheet,comparison_block,col_0,pathway_total,hits_total,hits_sig,ease,fet,gamma,col_7,lipid_related_hit
+Supp Table 2,Downregulated in Early OA over Healthy,Leukotriene metabolism,92,16,8,0.0022174,0.00036298,0.00015807,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Prostaglandin formation from arachidonate,78,20,7,0.035412,0.010037,0.00019128,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin E metabolism,54,12,5,0.058652,0.013222,0.0002187,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Porphyrin metabolism,43,15,5,0.11906,0.036184,0.00031041,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin B5 - CoA biosynthesis from pantothenate,12,6,3,0.17749,0.032714,0.0004369,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Androgen and estrogen biosynthesis and metabolism,95,24,6,0.19208,0.082291,0.00047606,,False
+Supp Table 2,Downregulated in Early OA over Healthy,C21-steroid hormone biosynthesis and metabolism,112,44,9,0.2023,0.10971,0.00050565,,False
+Supp Table 2,Downregulated in Early OA over Healthy,CoA Catabolism,7,2,2,0.24348,0.017101,0.00064534,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Prostaglandin formation from dihomo gama-linoleic acid,11,2,2,0.24348,0.017101,0.00064534,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Alkaloid biosynthesis II,10,4,2,0.42806,0.085768,0.0019793,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin B6 (pyridoxine) metabolism,11,4,2,0.42806,0.085768,0.0019793,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Methionine and cysteine metabolism,94,30,5,0.56312,0.35707,0.004678,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Glycerophospholipid metabolism,156,25,4,0.65253,0.42025,0.0085143,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Glutathione Metabolism,19,10,2,0.75385,0.38558,0.017579,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Tryptophan metabolism,94,39,5,0.77108,0.59774,0.020028,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Biopterin metabolism,22,11,2,0.78625,0.43446,0.022517,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin B9 (folate) metabolism,33,11,2,0.78625,0.43446,0.022517,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin A (retinol) metabolism,67,13,2,0.83889,0.52553,0.034534,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Drug metabolism - cytochrome P450,53,34,4,0.84238,0.67367,0.035577,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Selenoamino acid metabolism,35,14,2,0.86017,0.56727,0.041561,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Histidine metabolism,33,15,2,0.87865,0.60632,0.04921,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Tyrosine metabolism,160,57,6,0.8873,0.78441,0.053423,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Galactose metabolism,41,29,3,0.90999,0.75705,0.067091,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Lysine metabolism,52,19,2,0.9313,0.73601,0.084956,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Fructose and mannose metabolism,33,20,2,0.94043,0.7622,0.094895,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Sialic acid metabolism,107,21,2,0.94836,0.78612,0.10512,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Phosphatidylinositol phosphate metabolism,59,21,2,0.94836,0.78612,0.10512,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Arachidonic acid metabolism,95,22,2,0.95524,0.80793,0.11559,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Glycolysis and Gluconeogenesis,49,25,2,0.97089,0.862,0.148,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Urea cycle/amino group metabolism,85,39,3,0.97268,0.90648,0.15286,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Arginine and Proline Metabolism,45,28,2,0.98109,0.9019,0.18115,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Xenobiotics metabolism,110,34,2,0.99207,0.9517,0.24703,,False
+Supp Table 2,Downregulated in Early OA over Healthy,"Glycine, serine, alanine and threonine metabolism",88,36,2,0.99407,0.96211,0.26843,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Aspartate and asparagine metabolism,114,62,2,0.99987,0.9987,0.50511,,False
+Supp Table 2,Downregulated in Early OA over Healthy,N-Glycan biosynthesis,48,9,1,1,0.71986,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Glycosphingolipid biosynthesis - ganglioseries,62,7,1,1,0.62787,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,C5-Branched dibasic acid metabolism,10,3,1,1,0.34468,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Pyruvate Metabolism,20,8,1,1,0.6771,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Squalene and cholesterol biosynthesis,55,10,1,1,0.757,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Carnitine shuttle,72,9,1,1,0.71986,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin B1 (thiamin) metabolism,20,5,1,1,0.506,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Glycosphingolipid biosynthesis - globoseries,16,4,1,1,0.43098,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Glycosphingolipid biosynthesis - lactoseries,14,2,1,1,0.24541,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Bile acid biosynthesis,82,27,1,1,0.97892,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Propanoate metabolism,31,11,1,1,0.78926,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Blood Group Biosynthesis,44,2,1,1,0.24541,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin H (biotin) metabolism,5,4,1,1,0.43098,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Fatty Acid Metabolism,63,4,1,1,0.43098,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Saturated fatty acids beta-oxidation,36,4,1,1,0.43098,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Butanoate metabolism,34,19,1,1,0.93297,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Glycosphingolipid biosynthesis - neolactoseries,16,2,1,1,0.24541,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin B3 (nicotinate and nicotinamide) metabolism,28,12,1,1,0.81726,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Purine metabolism,80,38,1,1,0.99578,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,TCA cycle,31,11,1,1,0.78926,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Glycosphingolipid metabolism,67,16,1,1,0.89687,1,,True
+Supp Table 2,Downregulated in Early OA over Healthy,N-Glycan Degradation,16,5,1,1,0.506,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Vitamin B12 (cyanocobalamin) metabolism,9,1,1,1,0.13126,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Carbon fixation,10,6,1,1,0.57121,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Ubiquinone Biosynthesis,10,2,1,1,0.24541,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Pyrimidine metabolism,70,32,1,1,0.98983,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Drug metabolism - other enzymes,31,12,1,1,0.81726,1,,False
+Supp Table 2,Downregulated in Early OA over Healthy,Aminosugars metabolism,69,21,1,1,0.94975,1,,False
