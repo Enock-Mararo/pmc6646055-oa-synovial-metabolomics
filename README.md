@@ -26,7 +26,7 @@ Individual donor ages are not paired with sample IDs in the processed matrices (
 ![Supplement 4 HCA Dendrogram](r_outputs/supp4_hca_dendrogram_2d.png)
 
 ### Lipid Headclass Enrichment (Early OA vs. Healthy Baseline)
-![Early OA vs. Healthy Lipid Headclasses](r_outputs/supp6_first_col_early_vs_healthy_bluered_600dpi.jpg)
+![Early OA vs. Healthy Lipid Headclasses](r_outputs/supp6_first_col_early_vs_healthy.csv)
 
 ## What the Untargeted OA Data Tells Us About Eicosanoids
 
